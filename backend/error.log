@@ -1,0 +1,2282 @@
+[2023-08-17 06:37:30 +0000] [20481] [INFO] Starting gunicorn 20.1.0
+[2023-08-17 06:37:30 +0000] [20481] [INFO] Listening at: http://0.0.0.0:8000 (20481)
+[2023-08-17 06:37:30 +0000] [20481] [INFO] Using worker: sync
+[2023-08-17 06:37:30 +0000] [20482] [INFO] Booting worker with pid: 20482
+[2023-08-17 06:37:30 +0000] [20483] [INFO] Booting worker with pid: 20483
+[2023-08-17 06:37:30 +0000] [20484] [INFO] Booting worker with pid: 20484
+[2023-08-17 06:37:30 +0000] [20485] [INFO] Booting worker with pid: 20485
+[2023-08-17 06:37:31 +0000] [20486] [INFO] Booting worker with pid: 20486
+[2023-08-17 06:39:08 +0000] [20481] [INFO] Handling signal: winch
+[2023-08-17 06:40:51 +0000] [20481] [INFO] Handling signal: winch
+[2023-08-17 06:46:13 +0000] [20481] [INFO] Handling signal: winch
+[2023-08-17 06:51:42 +0000] [20481] [INFO] Handling signal: winch
+[2023-08-17 06:56:24 +0000] [20481] [INFO] Handling signal: hup
+[2023-08-17 06:56:24 +0000] [20481] [INFO] Hang up: Master
+[2023-08-17 06:56:24 +0000] [20481] [WARNING] Worker with pid 20482 was terminated due to signal 1
+[2023-08-17 06:56:24 +0000] [20481] [WARNING] Worker with pid 20484 was terminated due to signal 1
+[2023-08-17 06:56:24 +0000] [38647] [INFO] Booting worker with pid: 38647
+[2023-08-17 06:56:24 +0000] [38648] [INFO] Booting worker with pid: 38648
+[2023-08-17 06:56:24 +0000] [20481] [WARNING] Worker with pid 20483 was terminated due to signal 1
+[2023-08-17 06:56:24 +0000] [20481] [WARNING] Worker with pid 20485 was terminated due to signal 1
+[2023-08-17 06:56:24 +0000] [20481] [WARNING] Worker with pid 20486 was terminated due to signal 1
+[2023-08-17 06:56:24 +0000] [38649] [INFO] Booting worker with pid: 38649
+[2023-08-17 06:56:24 +0000] [38650] [INFO] Booting worker with pid: 38650
+[2023-08-17 06:56:24 +0000] [38651] [INFO] Booting worker with pid: 38651
+[2023-08-18 05:11:53 +0000] [47402] [INFO] Starting gunicorn 20.1.0
+[2023-08-18 05:11:53 +0000] [47402] [ERROR] Connection in use: ('0.0.0.0', 8000)
+[2023-08-18 05:11:53 +0000] [47402] [ERROR] Retrying in 1 second.
+[2023-08-18 05:11:54 +0000] [47402] [ERROR] Connection in use: ('0.0.0.0', 8000)
+[2023-08-18 05:11:54 +0000] [47402] [ERROR] Retrying in 1 second.
+[2023-08-18 05:11:55 +0000] [47402] [ERROR] Connection in use: ('0.0.0.0', 8000)
+[2023-08-18 05:11:55 +0000] [47402] [ERROR] Retrying in 1 second.
+[2023-08-18 05:11:56 +0000] [47402] [ERROR] Connection in use: ('0.0.0.0', 8000)
+[2023-08-18 05:11:56 +0000] [47402] [ERROR] Retrying in 1 second.
+[2023-08-18 05:11:57 +0000] [47402] [ERROR] Connection in use: ('0.0.0.0', 8000)
+[2023-08-18 05:11:57 +0000] [47402] [ERROR] Retrying in 1 second.
+[2023-08-18 05:11:58 +0000] [47402] [ERROR] Can't connect to ('0.0.0.0', 8000)
+[2023-08-18 05:52:39 +0000] [20481] [INFO] Handling signal: term
+[2023-08-18 05:52:39 +0000] [38647] [INFO] Worker exiting (pid: 38647)
+[2023-08-18 05:52:39 +0000] [38648] [INFO] Worker exiting (pid: 38648)
+[2023-08-18 05:52:39 +0000] [38649] [INFO] Worker exiting (pid: 38649)
+[2023-08-18 05:52:39 +0000] [38650] [INFO] Worker exiting (pid: 38650)
+[2023-08-18 05:52:39 +0000] [38651] [INFO] Worker exiting (pid: 38651)
+[2023-08-18 05:52:41 +0000] [20481] [INFO] Shutting down: Master
+[2023-08-18 05:53:39 +0000] [61821] [INFO] Starting gunicorn 20.1.0
+[2023-08-18 05:53:39 +0000] [61821] [INFO] Listening at: http://0.0.0.0:8000 (61821)
+[2023-08-18 05:53:39 +0000] [61821] [INFO] Using worker: sync
+[2023-08-18 05:53:39 +0000] [61822] [INFO] Booting worker with pid: 61822
+[2023-08-18 05:53:39 +0000] [61822] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1004, in _find_and_load_unlocked
+ModuleNotFoundError: No module named 'mian'
+[2023-08-18 05:53:39 +0000] [61822] [INFO] Worker exiting (pid: 61822)
+[2023-08-18 05:53:39 +0000] [61821] [INFO] Shutting down: Master
+[2023-08-18 05:53:39 +0000] [61821] [INFO] Reason: Worker failed to boot.
+[2023-08-18 05:54:13 +0000] [62096] [INFO] Starting gunicorn 20.1.0
+[2023-08-18 05:54:13 +0000] [62096] [INFO] Listening at: http://0.0.0.0:8000 (62096)
+[2023-08-18 05:54:13 +0000] [62096] [INFO] Using worker: sync
+[2023-08-18 05:54:13 +0000] [62097] [INFO] Booting worker with pid: 62097
+[2023-08-18 05:54:13 +0000] [62097] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1004, in _find_and_load_unlocked
+ModuleNotFoundError: No module named 'mian'
+[2023-08-18 05:54:13 +0000] [62097] [INFO] Worker exiting (pid: 62097)
+[2023-08-18 05:54:13 +0000] [62096] [INFO] Shutting down: Master
+[2023-08-18 05:54:13 +0000] [62096] [INFO] Reason: Worker failed to boot.
+[2023-08-18 05:54:37 +0000] [62308] [INFO] Starting gunicorn 20.1.0
+[2023-08-18 05:54:37 +0000] [62308] [INFO] Listening at: http://0.0.0.0:8000 (62308)
+[2023-08-18 05:54:37 +0000] [62308] [INFO] Using worker: sync
+[2023-08-18 05:54:37 +0000] [62309] [INFO] Booting worker with pid: 62309
+[2023-08-18 05:54:37 +0000] [62309] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1004, in _find_and_load_unlocked
+ModuleNotFoundError: No module named 'mian'
+[2023-08-18 05:54:37 +0000] [62309] [INFO] Worker exiting (pid: 62309)
+[2023-08-18 05:54:37 +0000] [62310] [INFO] Booting worker with pid: 62310
+[2023-08-18 05:54:37 +0000] [62310] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1004, in _find_and_load_unlocked
+ModuleNotFoundError: No module named 'mian'
+[2023-08-18 05:54:37 +0000] [62310] [INFO] Worker exiting (pid: 62310)
+[2023-08-18 05:54:37 +0000] [62308] [WARNING] Worker with pid 62310 was terminated due to signal 15
+[2023-08-18 05:54:37 +0000] [62308] [INFO] Shutting down: Master
+[2023-08-18 05:54:37 +0000] [62308] [INFO] Reason: Worker failed to boot.
+[2023-08-18 05:54:53 +0000] [62458] [INFO] Starting gunicorn 20.1.0
+[2023-08-18 05:54:53 +0000] [62458] [INFO] Listening at: http://0.0.0.0:8000 (62458)
+[2023-08-18 05:54:53 +0000] [62458] [INFO] Using worker: sync
+[2023-08-18 05:54:53 +0000] [62459] [INFO] Booting worker with pid: 62459
+[2023-08-18 05:54:53 +0000] [62459] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1004, in _find_and_load_unlocked
+ModuleNotFoundError: No module named 'mian'
+[2023-08-18 05:54:53 +0000] [62459] [INFO] Worker exiting (pid: 62459)
+[2023-08-18 05:54:53 +0000] [62458] [INFO] Shutting down: Master
+[2023-08-18 05:54:53 +0000] [62458] [INFO] Reason: Worker failed to boot.
+[2023-08-18 05:55:16 +0000] [62637] [INFO] Starting gunicorn 20.1.0
+[2023-08-18 05:55:16 +0000] [62637] [INFO] Listening at: http://0.0.0.0:8000 (62637)
+[2023-08-18 05:55:16 +0000] [62637] [INFO] Using worker: sync
+[2023-08-18 05:55:16 +0000] [62638] [INFO] Booting worker with pid: 62638
+[2023-08-18 05:55:16 +0000] [62642] [INFO] Booting worker with pid: 62642
+[2023-08-18 05:55:16 +0000] [62646] [INFO] Booting worker with pid: 62646
+[2023-08-18 05:55:16 +0000] [62647] [INFO] Booting worker with pid: 62647
+[2023-08-18 05:55:16 +0000] [62648] [INFO] Booting worker with pid: 62648
+[2023-08-18 05:56:01 +0000] [62637] [INFO] Handling signal: int
+[2023-08-18 05:56:01 +0000] [62642] [INFO] Worker exiting (pid: 62642)
+[2023-08-18 05:56:01 +0000] [62647] [INFO] Worker exiting (pid: 62647)
+[2023-08-18 05:56:01 +0000] [62638] [INFO] Worker exiting (pid: 62638)
+[2023-08-18 05:56:01 +0000] [62646] [INFO] Worker exiting (pid: 62646)
+[2023-08-18 05:56:01 +0000] [62648] [INFO] Worker exiting (pid: 62648)
+[2023-08-18 05:56:03 +0000] [62637] [INFO] Shutting down: Master
+[2023-08-18 05:56:52 +0000] [63281] [INFO] Starting gunicorn 20.1.0
+[2023-08-18 05:56:52 +0000] [63281] [INFO] Listening at: http://0.0.0.0:8000 (63281)
+[2023-08-18 05:56:52 +0000] [63281] [INFO] Using worker: sync
+[2023-08-18 05:56:52 +0000] [63288] [INFO] Booting worker with pid: 63288
+[2023-08-18 05:56:52 +0000] [63289] [INFO] Booting worker with pid: 63289
+[2023-08-18 05:56:52 +0000] [63290] [INFO] Booting worker with pid: 63290
+[2023-08-18 05:56:52 +0000] [63291] [INFO] Booting worker with pid: 63291
+[2023-08-18 05:56:52 +0000] [63292] [INFO] Booting worker with pid: 63292
+[2023-08-18 06:32:33 +0000] [63281] [INFO] Handling signal: hup
+[2023-08-18 06:32:33 +0000] [63281] [INFO] Hang up: Master
+[2023-08-18 06:32:33 +0000] [63281] [WARNING] Worker with pid 63290 was terminated due to signal 1
+[2023-08-18 06:32:33 +0000] [63281] [WARNING] Worker with pid 63291 was terminated due to signal 1
+[2023-08-18 06:32:33 +0000] [63281] [WARNING] Worker with pid 63289 was terminated due to signal 1
+[2023-08-18 06:32:33 +0000] [63281] [WARNING] Worker with pid 63292 was terminated due to signal 1
+[2023-08-18 06:32:33 +0000] [103714] [INFO] Booting worker with pid: 103714
+[2023-08-18 06:32:33 +0000] [103713] [INFO] Booting worker with pid: 103713
+[2023-08-18 06:32:33 +0000] [103712] [INFO] Booting worker with pid: 103712
+[2023-08-18 06:32:33 +0000] [103715] [INFO] Booting worker with pid: 103715
+[2023-08-18 06:32:33 +0000] [63281] [WARNING] Worker with pid 63288 was terminated due to signal 1
+[2023-08-18 06:32:33 +0000] [103716] [INFO] Booting worker with pid: 103716
+[2023-08-18 08:52:23 +0000] [63281] [CRITICAL] WORKER TIMEOUT (pid:103716)
+[2023-08-18 08:52:23 +0000] [103716] [INFO] Worker exiting (pid: 103716)
+[2023-08-18 08:52:23 +0000] [120799] [INFO] Booting worker with pid: 120799
+[2023-08-19 07:35:58 +0000] [63281] [INFO] Handling signal: term
+[2023-08-19 07:35:58 +0000] [103712] [INFO] Worker exiting (pid: 103712)
+[2023-08-19 07:35:58 +0000] [103713] [INFO] Worker exiting (pid: 103713)
+[2023-08-19 07:35:58 +0000] [103714] [INFO] Worker exiting (pid: 103714)
+[2023-08-19 07:35:58 +0000] [103715] [INFO] Worker exiting (pid: 103715)
+[2023-08-19 07:35:58 +0000] [120799] [INFO] Worker exiting (pid: 120799)
+[2023-08-19 07:36:00 +0000] [63281] [INFO] Shutting down: Master
+[2023-08-19 07:36:45 +0000] [128777] [INFO] Starting gunicorn 20.1.0
+[2023-08-19 07:36:45 +0000] [128777] [INFO] Listening at: http://0.0.0.0:8000 (128777)
+[2023-08-19 07:36:45 +0000] [128777] [INFO] Using worker: sync
+[2023-08-19 07:36:45 +0000] [128781] [INFO] Booting worker with pid: 128781
+[2023-08-19 07:36:45 +0000] [128782] [INFO] Booting worker with pid: 128782
+[2023-08-19 07:36:45 +0000] [128783] [INFO] Booting worker with pid: 128783
+[2023-08-19 07:36:45 +0000] [128784] [INFO] Booting worker with pid: 128784
+[2023-08-19 07:36:45 +0000] [128788] [INFO] Booting worker with pid: 128788
+[2023-08-19 07:37:04 +0000] [128781] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_90/main.py", line 68, in <module>
+    app.add_url_rule("/app/test/swift", view_func=gptgate_test_swift, methods=['GET', 'POST'])
+NameError: name 'gptgate_test_swift' is not defined
+[2023-08-19 07:37:04 +0000] [128781] [INFO] Worker exiting (pid: 128781)
+[2023-08-19 07:37:04 +0000] [128783] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_90/main.py", line 68, in <module>
+    app.add_url_rule("/app/test/swift", view_func=gptgate_test_swift, methods=['GET', 'POST'])
+NameError: name 'gptgate_test_swift' is not defined
+[2023-08-19 07:37:04 +0000] [128783] [INFO] Worker exiting (pid: 128783)
+[2023-08-19 07:37:04 +0000] [128782] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_90/main.py", line 68, in <module>
+    app.add_url_rule("/app/test/swift", view_func=gptgate_test_swift, methods=['GET', 'POST'])
+NameError: name 'gptgate_test_swift' is not defined
+[2023-08-19 07:37:04 +0000] [128782] [INFO] Worker exiting (pid: 128782)
+[2023-08-19 07:37:04 +0000] [128784] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_90/main.py", line 68, in <module>
+    app.add_url_rule("/app/test/swift", view_func=gptgate_test_swift, methods=['GET', 'POST'])
+NameError: name 'gptgate_test_swift' is not defined
+[2023-08-19 07:37:04 +0000] [128784] [INFO] Worker exiting (pid: 128784)
+[2023-08-19 07:37:04 +0000] [128788] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_90/main.py", line 68, in <module>
+    app.add_url_rule("/app/test/swift", view_func=gptgate_test_swift, methods=['GET', 'POST'])
+NameError: name 'gptgate_test_swift' is not defined
+[2023-08-19 07:37:04 +0000] [128788] [INFO] Worker exiting (pid: 128788)
+[2023-08-19 07:37:05 +0000] [128777] [WARNING] Worker with pid 128784 was terminated due to signal 15
+[2023-08-19 07:37:05 +0000] [128777] [WARNING] Worker with pid 128788 was terminated due to signal 15
+[2023-08-19 07:37:05 +0000] [128777] [WARNING] Worker with pid 128783 was terminated due to signal 15
+[2023-08-19 07:37:05 +0000] [128777] [WARNING] Worker with pid 128782 was terminated due to signal 15
+[2023-08-19 07:37:05 +0000] [128777] [INFO] Shutting down: Master
+[2023-08-19 07:37:05 +0000] [128777] [INFO] Reason: Worker failed to boot.
+[2023-08-19 07:37:54 +0000] [129150] [INFO] Starting gunicorn 20.1.0
+[2023-08-19 07:37:54 +0000] [129150] [INFO] Listening at: http://0.0.0.0:8000 (129150)
+[2023-08-19 07:37:54 +0000] [129150] [INFO] Using worker: sync
+[2023-08-19 07:37:54 +0000] [129151] [INFO] Booting worker with pid: 129151
+[2023-08-19 07:37:54 +0000] [129152] [INFO] Booting worker with pid: 129152
+[2023-08-19 07:37:54 +0000] [129153] [INFO] Booting worker with pid: 129153
+[2023-08-19 07:37:54 +0000] [129154] [INFO] Booting worker with pid: 129154
+[2023-08-19 07:37:54 +0000] [129155] [INFO] Booting worker with pid: 129155
+[2023-08-19 07:38:13 +0000] [129151] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_90/main.py", line 68, in <module>
+    app.add_url_rule("/app/test/swift", view_func=gptgate_test_swift, methods=['GET', 'POST'])
+NameError: name 'gptgate_test_swift' is not defined
+[2023-08-19 07:38:13 +0000] [129151] [INFO] Worker exiting (pid: 129151)
+[2023-08-19 07:38:13 +0000] [129153] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_90/main.py", line 68, in <module>
+    app.add_url_rule("/app/test/swift", view_func=gptgate_test_swift, methods=['GET', 'POST'])
+NameError: name 'gptgate_test_swift' is not defined
+[2023-08-19 07:38:13 +0000] [129155] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_90/main.py", line 68, in <module>
+    app.add_url_rule("/app/test/swift", view_func=gptgate_test_swift, methods=['GET', 'POST'])
+NameError: name 'gptgate_test_swift' is not defined
+[2023-08-19 07:38:13 +0000] [129154] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_90/main.py", line 68, in <module>
+    app.add_url_rule("/app/test/swift", view_func=gptgate_test_swift, methods=['GET', 'POST'])
+NameError: name 'gptgate_test_swift' is not defined
+[2023-08-19 07:38:13 +0000] [129153] [INFO] Worker exiting (pid: 129153)
+[2023-08-19 07:38:13 +0000] [129152] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_90/main.py", line 68, in <module>
+    app.add_url_rule("/app/test/swift", view_func=gptgate_test_swift, methods=['GET', 'POST'])
+NameError: name 'gptgate_test_swift' is not defined
+[2023-08-19 07:38:13 +0000] [129155] [INFO] Worker exiting (pid: 129155)
+[2023-08-19 07:38:13 +0000] [129152] [INFO] Worker exiting (pid: 129152)
+[2023-08-19 07:38:13 +0000] [129154] [INFO] Worker exiting (pid: 129154)
+[2023-08-19 07:38:14 +0000] [129150] [WARNING] Worker with pid 129153 was terminated due to signal 15
+[2023-08-19 07:38:14 +0000] [129150] [WARNING] Worker with pid 129155 was terminated due to signal 15
+[2023-08-19 07:38:14 +0000] [129150] [WARNING] Worker with pid 129152 was terminated due to signal 15
+[2023-08-19 07:38:14 +0000] [129150] [WARNING] Worker with pid 129154 was terminated due to signal 15
+[2023-08-19 07:38:15 +0000] [129150] [INFO] Shutting down: Master
+[2023-08-19 07:38:15 +0000] [129150] [INFO] Reason: Worker failed to boot.
+[2023-08-19 07:40:19 +0000] [129830] [INFO] Starting gunicorn 20.1.0
+[2023-08-19 07:40:19 +0000] [129830] [INFO] Listening at: http://0.0.0.0:8000 (129830)
+[2023-08-19 07:40:19 +0000] [129830] [INFO] Using worker: sync
+[2023-08-19 07:40:19 +0000] [129831] [INFO] Booting worker with pid: 129831
+[2023-08-19 07:40:19 +0000] [129832] [INFO] Booting worker with pid: 129832
+[2023-08-19 07:40:19 +0000] [129833] [INFO] Booting worker with pid: 129833
+[2023-08-19 07:40:19 +0000] [129834] [INFO] Booting worker with pid: 129834
+[2023-08-19 07:40:19 +0000] [129835] [INFO] Booting worker with pid: 129835
+[2023-08-19 07:58:41 +0000] [129830] [INFO] Handling signal: winch
+[2023-08-19 07:58:50 +0000] [129830] [INFO] Handling signal: int
+[2023-08-19 07:58:50 +0000] [129835] [INFO] Worker exiting (pid: 129835)
+[2023-08-19 07:58:50 +0000] [129834] [INFO] Worker exiting (pid: 129834)
+[2023-08-19 07:58:50 +0000] [129833] [INFO] Worker exiting (pid: 129833)
+[2023-08-19 07:58:50 +0000] [129832] [INFO] Worker exiting (pid: 129832)
+[2023-08-19 07:58:50 +0000] [129831] [INFO] Worker exiting (pid: 129831)
+[2023-08-19 07:58:52 +0000] [129830] [WARNING] Worker with pid 129835 was terminated due to signal 2
+[2023-08-19 07:58:52 +0000] [129830] [WARNING] Worker with pid 129831 was terminated due to signal 2
+[2023-08-19 07:58:52 +0000] [129830] [WARNING] Worker with pid 129833 was terminated due to signal 2
+[2023-08-19 07:58:52 +0000] [129830] [WARNING] Worker with pid 129832 was terminated due to signal 2
+[2023-08-19 07:58:52 +0000] [129830] [WARNING] Worker with pid 129834 was terminated due to signal 2
+[2023-08-19 07:58:52 +0000] [129830] [INFO] Shutting down: Master
+[2023-08-19 07:59:02 +0000] [133429] [INFO] Starting gunicorn 20.1.0
+[2023-08-19 07:59:02 +0000] [133429] [INFO] Listening at: http://0.0.0.0:8000 (133429)
+[2023-08-19 07:59:02 +0000] [133429] [INFO] Using worker: sync
+[2023-08-19 07:59:02 +0000] [133433] [INFO] Booting worker with pid: 133433
+[2023-08-19 07:59:02 +0000] [133434] [INFO] Booting worker with pid: 133434
+[2023-08-19 07:59:02 +0000] [133435] [INFO] Booting worker with pid: 133435
+[2023-08-19 07:59:03 +0000] [133436] [INFO] Booting worker with pid: 133436
+[2023-08-19 07:59:03 +0000] [133437] [INFO] Booting worker with pid: 133437
+[2023-08-19 09:38:55 +0000] [133429] [INFO] Handling signal: hup
+[2023-08-19 09:38:55 +0000] [133429] [INFO] Hang up: Master
+[2023-08-19 09:38:55 +0000] [151635] [INFO] Booting worker with pid: 151635
+[2023-08-19 09:38:55 +0000] [133429] [WARNING] Worker with pid 133433 was terminated due to signal 1
+[2023-08-19 09:38:55 +0000] [133429] [WARNING] Worker with pid 133437 was terminated due to signal 1
+[2023-08-19 09:38:55 +0000] [151636] [INFO] Booting worker with pid: 151636
+[2023-08-19 09:38:55 +0000] [151637] [INFO] Booting worker with pid: 151637
+[2023-08-19 09:38:55 +0000] [151638] [INFO] Booting worker with pid: 151638
+[2023-08-19 09:38:55 +0000] [133429] [WARNING] Worker with pid 133434 was terminated due to signal 1
+[2023-08-19 09:38:55 +0000] [133429] [WARNING] Worker with pid 133435 was terminated due to signal 1
+[2023-08-19 09:38:55 +0000] [133429] [WARNING] Worker with pid 133436 was terminated due to signal 1
+[2023-08-19 09:38:55 +0000] [151639] [INFO] Booting worker with pid: 151639
+[2023-08-20 18:43:55 +0000] [133429] [CRITICAL] WORKER TIMEOUT (pid:151637)
+[2023-08-20 18:43:55 +0000] [151637] [INFO] Worker exiting (pid: 151637)
+[2023-08-20 18:43:55 +0000] [154742] [INFO] Booting worker with pid: 154742
+[2023-08-21 05:48:31 +0000] [133429] [INFO] Handling signal: term
+[2023-08-21 05:48:31 +0000] [133429] [WARNING] Worker with pid 151638 was terminated due to signal 1
+[2023-08-21 05:48:31 +0000] [133429] [WARNING] Worker with pid 151639 was terminated due to signal 1
+[2023-08-21 05:48:31 +0000] [133429] [WARNING] Worker with pid 154742 was terminated due to signal 1
+[2023-08-21 05:48:31 +0000] [133429] [WARNING] Worker with pid 151635 was terminated due to signal 1
+[2023-08-21 05:48:31 +0000] [133429] [WARNING] Worker with pid 151636 was terminated due to signal 1
+[2023-08-21 05:48:31 +0000] [133429] [INFO] Shutting down: Master
+[2023-08-21 05:50:53 +0000] [3323] [INFO] Starting gunicorn 20.1.0
+[2023-08-21 05:50:53 +0000] [3323] [INFO] Listening at: http://0.0.0.0:8000 (3323)
+[2023-08-21 05:50:53 +0000] [3323] [INFO] Using worker: sync
+[2023-08-21 05:50:53 +0000] [3677] [INFO] Booting worker with pid: 3677
+[2023-08-21 05:50:53 +0000] [3690] [INFO] Booting worker with pid: 3690
+[2023-08-21 05:50:53 +0000] [3677] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_90/main.py", line 22, in <module>
+    from flask import Flask, render_template, flash, request, jsonify,redirect,abort
+ModuleNotFoundError: No module named 'flask'
+[2023-08-21 05:50:53 +0000] [3677] [INFO] Worker exiting (pid: 3677)
+[2023-08-21 05:50:53 +0000] [3690] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_90/main.py", line 22, in <module>
+    from flask import Flask, render_template, flash, request, jsonify,redirect,abort
+ModuleNotFoundError: No module named 'flask'
+[2023-08-21 05:50:53 +0000] [3690] [INFO] Worker exiting (pid: 3690)
+[2023-08-21 05:50:53 +0000] [3701] [INFO] Booting worker with pid: 3701
+[2023-08-21 05:50:53 +0000] [3701] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_90/main.py", line 22, in <module>
+    from flask import Flask, render_template, flash, request, jsonify,redirect,abort
+ModuleNotFoundError: No module named 'flask'
+[2023-08-21 05:50:53 +0000] [3701] [INFO] Worker exiting (pid: 3701)
+[2023-08-21 05:50:53 +0000] [3716] [INFO] Booting worker with pid: 3716
+[2023-08-21 05:50:53 +0000] [3716] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_90/main.py", line 22, in <module>
+    from flask import Flask, render_template, flash, request, jsonify,redirect,abort
+ModuleNotFoundError: No module named 'flask'
+[2023-08-21 05:50:53 +0000] [3716] [INFO] Worker exiting (pid: 3716)
+[2023-08-21 05:50:53 +0000] [3724] [INFO] Booting worker with pid: 3724
+[2023-08-21 05:50:53 +0000] [3724] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_90/main.py", line 22, in <module>
+    from flask import Flask, render_template, flash, request, jsonify,redirect,abort
+ModuleNotFoundError: No module named 'flask'
+[2023-08-21 05:50:53 +0000] [3724] [INFO] Worker exiting (pid: 3724)
+[2023-08-21 05:50:54 +0000] [3323] [WARNING] Worker with pid 3716 was terminated due to signal 15
+[2023-08-21 05:50:54 +0000] [3323] [WARNING] Worker with pid 3701 was terminated due to signal 15
+[2023-08-21 05:50:54 +0000] [3323] [WARNING] Worker with pid 3724 was terminated due to signal 15
+[2023-08-21 05:51:10 +0000] [4480] [INFO] Starting gunicorn 20.1.0
+[2023-08-21 05:51:10 +0000] [4480] [INFO] Listening at: http://0.0.0.0:8000 (4480)
+[2023-08-21 05:51:10 +0000] [4480] [INFO] Using worker: sync
+[2023-08-21 05:51:10 +0000] [4481] [INFO] Booting worker with pid: 4481
+[2023-08-21 05:51:10 +0000] [4481] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_90/main.py", line 22, in <module>
+    from flask import Flask, render_template, flash, request, jsonify,redirect,abort
+ModuleNotFoundError: No module named 'flask'
+[2023-08-21 05:51:10 +0000] [4481] [INFO] Worker exiting (pid: 4481)
+[2023-08-21 05:51:10 +0000] [4482] [INFO] Booting worker with pid: 4482
+[2023-08-21 05:51:10 +0000] [4482] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_90/main.py", line 22, in <module>
+    from flask import Flask, render_template, flash, request, jsonify,redirect,abort
+ModuleNotFoundError: No module named 'flask'
+[2023-08-21 05:51:10 +0000] [4482] [INFO] Worker exiting (pid: 4482)
+[2023-08-21 05:51:10 +0000] [4486] [INFO] Booting worker with pid: 4486
+[2023-08-21 05:51:10 +0000] [4486] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_90/main.py", line 22, in <module>
+    from flask import Flask, render_template, flash, request, jsonify,redirect,abort
+ModuleNotFoundError: No module named 'flask'
+[2023-08-21 05:51:10 +0000] [4486] [INFO] Worker exiting (pid: 4486)
+[2023-08-21 05:51:10 +0000] [4487] [INFO] Booting worker with pid: 4487
+[2023-08-21 05:51:10 +0000] [4487] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_90/main.py", line 22, in <module>
+    from flask import Flask, render_template, flash, request, jsonify,redirect,abort
+ModuleNotFoundError: No module named 'flask'
+[2023-08-21 05:51:10 +0000] [4487] [INFO] Worker exiting (pid: 4487)
+[2023-08-21 05:51:10 +0000] [4480] [WARNING] Worker with pid 4482 was terminated due to signal 15
+[2023-08-21 05:51:10 +0000] [4480] [WARNING] Worker with pid 4486 was terminated due to signal 15
+[2023-08-21 05:51:10 +0000] [4480] [WARNING] Worker with pid 4487 was terminated due to signal 15
+[2023-08-21 05:51:10 +0000] [4480] [INFO] Shutting down: Master
+[2023-08-21 05:51:10 +0000] [4480] [INFO] Reason: Worker failed to boot.
+[2023-08-21 05:51:40 +0000] [4602] [INFO] Starting gunicorn 20.1.0
+[2023-08-21 05:51:40 +0000] [4602] [INFO] Listening at: http://0.0.0.0:8000 (4602)
+[2023-08-21 05:51:40 +0000] [4602] [INFO] Using worker: sync
+[2023-08-21 05:51:40 +0000] [4603] [INFO] Booting worker with pid: 4603
+[2023-08-21 05:51:40 +0000] [4603] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_90/main.py", line 22, in <module>
+    from flask import Flask, render_template, flash, request, jsonify,redirect,abort
+ModuleNotFoundError: No module named 'flask'
+[2023-08-21 05:51:40 +0000] [4603] [INFO] Worker exiting (pid: 4603)
+[2023-08-21 05:51:40 +0000] [4602] [INFO] Shutting down: Master
+[2023-08-21 05:51:40 +0000] [4602] [INFO] Reason: Worker failed to boot.
+[2023-08-21 05:56:09 +0000] [5233] [INFO] Starting gunicorn 20.1.0
+[2023-08-21 05:56:09 +0000] [5233] [INFO] Listening at: http://0.0.0.0:8000 (5233)
+[2023-08-21 05:56:09 +0000] [5233] [INFO] Using worker: sync
+[2023-08-21 05:56:09 +0000] [5234] [INFO] Booting worker with pid: 5234
+[2023-08-21 05:56:10 +0000] [5235] [INFO] Booting worker with pid: 5235
+[2023-08-21 05:56:10 +0000] [5236] [INFO] Booting worker with pid: 5236
+[2023-08-21 05:56:10 +0000] [5237] [INFO] Booting worker with pid: 5237
+[2023-08-21 05:56:10 +0000] [5238] [INFO] Booting worker with pid: 5238
+[2023-08-21 05:56:20 +0000] [5233] [INFO] Handling signal: int
+[2023-08-21 05:56:20 +0000] [5235] [INFO] Worker exiting (pid: 5235)
+[2023-08-21 05:56:20 +0000] [5238] [INFO] Worker exiting (pid: 5238)
+[2023-08-21 05:56:20 +0000] [5237] [INFO] Worker exiting (pid: 5237)
+[2023-08-21 05:56:20 +0000] [5236] [INFO] Worker exiting (pid: 5236)
+[2023-08-21 05:56:20 +0000] [5234] [INFO] Worker exiting (pid: 5234)
+[2023-08-21 05:56:22 +0000] [5233] [INFO] Shutting down: Master
+[2023-08-21 05:56:54 +0000] [5394] [INFO] Starting gunicorn 20.1.0
+[2023-08-21 05:56:54 +0000] [5394] [INFO] Listening at: http://0.0.0.0:8000 (5394)
+[2023-08-21 05:56:54 +0000] [5394] [INFO] Using worker: sync
+[2023-08-21 05:56:54 +0000] [5395] [INFO] Booting worker with pid: 5395
+[2023-08-21 05:56:54 +0000] [5396] [INFO] Booting worker with pid: 5396
+[2023-08-21 05:56:54 +0000] [5397] [INFO] Booting worker with pid: 5397
+[2023-08-21 05:56:54 +0000] [5398] [INFO] Booting worker with pid: 5398
+[2023-08-21 05:56:54 +0000] [5399] [INFO] Booting worker with pid: 5399
+[2023-08-21 05:58:33 +0000] [5394] [INFO] Handling signal: int
+[2023-08-21 05:58:33 +0000] [5397] [INFO] Worker exiting (pid: 5397)
+[2023-08-21 05:58:33 +0000] [5396] [INFO] Worker exiting (pid: 5396)
+[2023-08-21 05:58:33 +0000] [5395] [INFO] Worker exiting (pid: 5395)
+[2023-08-21 05:58:33 +0000] [5398] [INFO] Worker exiting (pid: 5398)
+[2023-08-21 05:58:33 +0000] [5399] [INFO] Worker exiting (pid: 5399)
+[2023-08-21 05:58:35 +0000] [5394] [INFO] Shutting down: Master
+[2023-08-21 05:59:59 +0000] [6161] [INFO] Starting gunicorn 20.1.0
+[2023-08-21 05:59:59 +0000] [6161] [INFO] Listening at: http://0.0.0.0:8000 (6161)
+[2023-08-21 05:59:59 +0000] [6161] [INFO] Using worker: sync
+[2023-08-21 05:59:59 +0000] [6166] [INFO] Booting worker with pid: 6166
+[2023-08-21 06:00:00 +0000] [6167] [INFO] Booting worker with pid: 6167
+[2023-08-21 06:00:00 +0000] [6168] [INFO] Booting worker with pid: 6168
+[2023-08-21 06:00:00 +0000] [6169] [INFO] Booting worker with pid: 6169
+[2023-08-21 06:00:00 +0000] [6170] [INFO] Booting worker with pid: 6170
+[2023-08-21 06:02:49 +0000] [6161] [INFO] Handling signal: hup
+[2023-08-21 06:02:49 +0000] [6161] [INFO] Hang up: Master
+[2023-08-21 06:02:49 +0000] [6974] [INFO] Booting worker with pid: 6974
+[2023-08-21 06:02:49 +0000] [6161] [WARNING] Worker with pid 6166 was terminated due to signal 1
+[2023-08-21 06:02:49 +0000] [6161] [WARNING] Worker with pid 6167 was terminated due to signal 1
+[2023-08-21 06:02:49 +0000] [6161] [WARNING] Worker with pid 6168 was terminated due to signal 1
+[2023-08-21 06:02:49 +0000] [6161] [WARNING] Worker with pid 6169 was terminated due to signal 1
+[2023-08-21 06:02:49 +0000] [6161] [WARNING] Worker with pid 6170 was terminated due to signal 1
+[2023-08-21 06:02:49 +0000] [6975] [INFO] Booting worker with pid: 6975
+[2023-08-21 06:02:49 +0000] [6976] [INFO] Booting worker with pid: 6976
+[2023-08-21 06:02:49 +0000] [6977] [INFO] Booting worker with pid: 6977
+[2023-08-21 06:02:49 +0000] [6978] [INFO] Booting worker with pid: 6978
+[2023-08-24 01:18:09 +0000] [6161] [INFO] Handling signal: term
+[2023-08-24 01:18:09 +0000] [6974] [INFO] Worker exiting (pid: 6974)
+[2023-08-24 01:18:09 +0000] [6975] [INFO] Worker exiting (pid: 6975)
+[2023-08-24 01:18:09 +0000] [6976] [INFO] Worker exiting (pid: 6976)
+[2023-08-24 01:18:09 +0000] [6977] [INFO] Worker exiting (pid: 6977)
+[2023-08-24 01:18:09 +0000] [6978] [INFO] Worker exiting (pid: 6978)
+[2023-08-24 01:18:11 +0000] [6161] [INFO] Shutting down: Master
+[2023-08-24 01:18:41 +0000] [129552] [INFO] Starting gunicorn 20.1.0
+[2023-08-24 01:18:41 +0000] [129552] [INFO] Listening at: http://0.0.0.0:8000 (129552)
+[2023-08-24 01:18:41 +0000] [129552] [INFO] Using worker: sync
+[2023-08-24 01:18:41 +0000] [129557] [INFO] Booting worker with pid: 129557
+[2023-08-24 01:18:41 +0000] [129558] [INFO] Booting worker with pid: 129558
+[2023-08-24 01:18:41 +0000] [129559] [INFO] Booting worker with pid: 129559
+[2023-08-24 01:18:41 +0000] [129560] [INFO] Booting worker with pid: 129560
+[2023-08-24 01:18:41 +0000] [129561] [INFO] Booting worker with pid: 129561
+[2023-08-24 01:22:28 +0000] [129552] [INFO] Handling signal: hup
+[2023-08-24 01:22:28 +0000] [129552] [INFO] Hang up: Master
+[2023-08-24 01:22:28 +0000] [129552] [WARNING] Worker with pid 129560 was terminated due to signal 1
+[2023-08-24 01:22:28 +0000] [129552] [WARNING] Worker with pid 129558 was terminated due to signal 1
+[2023-08-24 01:22:28 +0000] [129876] [INFO] Booting worker with pid: 129876
+[2023-08-24 01:22:28 +0000] [129878] [INFO] Booting worker with pid: 129878
+[2023-08-24 01:22:28 +0000] [129877] [INFO] Booting worker with pid: 129877
+[2023-08-24 01:22:28 +0000] [129880] [INFO] Booting worker with pid: 129880
+[2023-08-24 01:22:28 +0000] [129879] [INFO] Booting worker with pid: 129879
+[2023-08-24 01:35:35 +0000] [129552] [INFO] Handling signal: term
+[2023-08-24 01:35:35 +0000] [129877] [INFO] Worker exiting (pid: 129877)
+[2023-08-24 01:35:35 +0000] [129878] [INFO] Worker exiting (pid: 129878)
+[2023-08-24 01:35:35 +0000] [129879] [INFO] Worker exiting (pid: 129879)
+[2023-08-24 01:35:35 +0000] [129880] [INFO] Worker exiting (pid: 129880)
+[2023-08-24 01:35:35 +0000] [129876] [INFO] Worker exiting (pid: 129876)
+[2023-08-24 01:35:37 +0000] [129552] [INFO] Shutting down: Master
+[2023-08-24 01:36:36 +0000] [131201] [INFO] Starting gunicorn 20.1.0
+[2023-08-24 01:36:36 +0000] [131201] [INFO] Listening at: http://0.0.0.0:8000 (131201)
+[2023-08-24 01:36:36 +0000] [131201] [INFO] Using worker: sync
+[2023-08-24 01:36:36 +0000] [131203] [INFO] Booting worker with pid: 131203
+[2023-08-24 01:36:36 +0000] [131204] [INFO] Booting worker with pid: 131204
+[2023-08-24 01:36:36 +0000] [131205] [INFO] Booting worker with pid: 131205
+[2023-08-24 01:36:36 +0000] [131206] [INFO] Booting worker with pid: 131206
+[2023-08-24 01:36:36 +0000] [131207] [INFO] Booting worker with pid: 131207
+[2023-08-24 01:45:55 +0000] [131201] [INFO] Handling signal: hup
+[2023-08-24 01:45:55 +0000] [131201] [INFO] Hang up: Master
+[2023-08-24 01:45:55 +0000] [132148] [INFO] Booting worker with pid: 132148
+[2023-08-24 01:45:55 +0000] [131201] [WARNING] Worker with pid 131204 was terminated due to signal 1
+[2023-08-24 01:45:55 +0000] [132149] [INFO] Booting worker with pid: 132149
+[2023-08-24 01:45:55 +0000] [132150] [INFO] Booting worker with pid: 132150
+[2023-08-24 01:45:55 +0000] [132151] [INFO] Booting worker with pid: 132151
+[2023-08-24 01:45:55 +0000] [132152] [INFO] Booting worker with pid: 132152
+[2023-08-28 10:57:34 +0000] [131201] [CRITICAL] WORKER TIMEOUT (pid:132150)
+[2023-08-28 10:57:34 +0000] [132150] [INFO] Worker exiting (pid: 132150)
+[2023-08-28 10:57:35 +0000] [211176] [INFO] Booting worker with pid: 211176
+[2023-08-30 03:31:21 +0000] [131201] [CRITICAL] WORKER TIMEOUT (pid:132148)
+[2023-08-30 03:31:21 +0000] [132148] [INFO] Worker exiting (pid: 132148)
+[2023-08-30 03:31:21 +0000] [259428] [INFO] Booting worker with pid: 259428
+[2023-08-30 03:40:16 +0000] [131201] [CRITICAL] WORKER TIMEOUT (pid:132151)
+[2023-08-30 03:40:16 +0000] [132151] [INFO] Worker exiting (pid: 132151)
+[2023-08-30 03:40:16 +0000] [260404] [INFO] Booting worker with pid: 260404
+[2023-08-31 02:19:19 +0000] [131201] [CRITICAL] WORKER TIMEOUT (pid:259428)
+[2023-08-31 02:19:19 +0000] [259428] [INFO] Worker exiting (pid: 259428)
+[2023-08-31 02:19:20 +0000] [345400] [INFO] Booting worker with pid: 345400
+[2023-09-01 03:38:04 +0000] [131201] [INFO] Handling signal: term
+[2023-09-01 03:38:04 +0000] [260404] [INFO] Worker exiting (pid: 260404)
+[2023-09-01 03:38:04 +0000] [132152] [INFO] Worker exiting (pid: 132152)
+[2023-09-01 03:38:04 +0000] [211176] [INFO] Worker exiting (pid: 211176)
+[2023-09-01 03:38:04 +0000] [132149] [INFO] Worker exiting (pid: 132149)
+[2023-09-01 03:38:04 +0000] [345400] [INFO] Worker exiting (pid: 345400)
+[2023-09-01 03:38:07 +0000] [131201] [INFO] Shutting down: Master
+[2023-09-01 03:38:15 +0000] [398053] [INFO] Starting gunicorn 20.1.0
+[2023-09-01 03:38:15 +0000] [398053] [INFO] Listening at: http://0.0.0.0:8000 (398053)
+[2023-09-01 03:38:15 +0000] [398053] [INFO] Using worker: sync
+[2023-09-01 03:38:15 +0000] [398061] [INFO] Booting worker with pid: 398061
+[2023-09-01 03:38:15 +0000] [398062] [INFO] Booting worker with pid: 398062
+[2023-09-01 03:38:15 +0000] [398063] [INFO] Booting worker with pid: 398063
+[2023-09-01 03:38:15 +0000] [398068] [INFO] Booting worker with pid: 398068
+[2023-09-01 03:38:15 +0000] [398072] [INFO] Booting worker with pid: 398072
+[2023-09-03 09:03:24 +0000] [398053] [CRITICAL] WORKER TIMEOUT (pid:398072)
+[2023-09-03 09:03:24 +0000] [398072] [INFO] Worker exiting (pid: 398072)
+[2023-09-03 09:03:24 +0000] [433395] [INFO] Booting worker with pid: 433395
+[2023-09-03 09:03:55 +0000] [398053] [CRITICAL] WORKER TIMEOUT (pid:398063)
+[2023-09-03 09:03:55 +0000] [398063] [INFO] Worker exiting (pid: 398063)
+[2023-09-03 09:03:55 +0000] [433397] [INFO] Booting worker with pid: 433397
+[2023-09-04 00:52:09 +0000] [398053] [CRITICAL] WORKER TIMEOUT (pid:398068)
+[2023-09-04 00:52:09 +0000] [398068] [INFO] Worker exiting (pid: 398068)
+[2023-09-04 00:52:09 +0000] [434742] [INFO] Booting worker with pid: 434742
+[2023-09-04 02:23:38 +0000] [398053] [CRITICAL] WORKER TIMEOUT (pid:433395)
+[2023-09-04 02:23:38 +0000] [433395] [INFO] Worker exiting (pid: 433395)
+[2023-09-04 02:23:39 +0000] [444018] [INFO] Booting worker with pid: 444018
+[2023-09-04 10:06:17 +0000] [444018] [INFO] Worker exiting (pid: 444018)
+[2023-09-04 10:06:17 +0000] [434742] [INFO] Worker exiting (pid: 434742)
+[2023-09-04 10:06:17 +0000] [398062] [INFO] Worker exiting (pid: 398062)
+[2023-09-04 10:06:17 +0000] [433397] [INFO] Worker exiting (pid: 433397)
+[2023-09-04 10:06:17 +0000] [398061] [INFO] Worker exiting (pid: 398061)
+[2023-09-04 10:06:17 +0000] [398053] [INFO] Handling signal: term
+[2023-09-04 10:06:18 +0000] [398053] [WARNING] Worker with pid 434742 was terminated due to signal 15
+[2023-09-04 10:06:18 +0000] [398053] [WARNING] Worker with pid 398062 was terminated due to signal 15
+[2023-09-04 10:06:18 +0000] [398053] [WARNING] Worker with pid 433397 was terminated due to signal 15
+[2023-09-04 10:06:18 +0000] [398053] [WARNING] Worker with pid 398061 was terminated due to signal 15
+[2023-09-04 10:06:18 +0000] [398053] [WARNING] Worker with pid 444018 was terminated due to signal 15
+[2023-09-04 10:06:18 +0000] [398053] [INFO] Shutting down: Master
+[2023-09-05 01:17:59 +0000] [487085] [INFO] Starting gunicorn 20.1.0
+[2023-09-05 01:17:59 +0000] [487085] [INFO] Listening at: http://0.0.0.0:8000 (487085)
+[2023-09-05 01:17:59 +0000] [487085] [INFO] Using worker: sync
+[2023-09-05 01:17:59 +0000] [487090] [INFO] Booting worker with pid: 487090
+[2023-09-05 01:17:59 +0000] [487091] [INFO] Booting worker with pid: 487091
+[2023-09-05 01:17:59 +0000] [487092] [INFO] Booting worker with pid: 487092
+[2023-09-05 01:17:59 +0000] [487093] [INFO] Booting worker with pid: 487093
+[2023-09-05 01:17:59 +0000] [487094] [INFO] Booting worker with pid: 487094
+[2023-09-05 01:38:27 +0000] [487085] [CRITICAL] WORKER TIMEOUT (pid:487094)
+[2023-09-05 01:38:27 +0000] [487094] [INFO] Worker exiting (pid: 487094)
+[2023-09-05 01:38:27 +0000] [488458] [INFO] Booting worker with pid: 488458
+[2023-09-05 03:07:53 +0000] [488458] [INFO] Autorestarting worker after current request.
+[2023-09-05 03:07:53 +0000] [488458] [INFO] Worker exiting (pid: 488458)
+[2023-09-05 03:07:53 +0000] [494483] [INFO] Booting worker with pid: 494483
+[2023-09-05 03:15:13 +0000] [487091] [INFO] Autorestarting worker after current request.
+[2023-09-05 03:15:13 +0000] [487091] [INFO] Worker exiting (pid: 487091)
+[2023-09-05 03:15:13 +0000] [494966] [INFO] Booting worker with pid: 494966
+[2023-09-05 03:52:41 +0000] [487090] [INFO] Autorestarting worker after current request.
+[2023-09-05 03:52:42 +0000] [487090] [INFO] Worker exiting (pid: 487090)
+[2023-09-05 03:52:42 +0000] [497448] [INFO] Booting worker with pid: 497448
+[2023-09-05 07:41:09 +0000] [487085] [INFO] Handling signal: hup
+[2023-09-05 07:41:09 +0000] [487085] [INFO] Hang up: Master
+[2023-09-05 07:41:09 +0000] [487085] [WARNING] Worker with pid 487093 was terminated due to signal 1
+[2023-09-05 07:41:09 +0000] [487085] [WARNING] Worker with pid 494966 was terminated due to signal 1
+[2023-09-05 07:41:09 +0000] [487085] [WARNING] Worker with pid 497448 was terminated due to signal 1
+[2023-09-05 07:41:09 +0000] [487085] [WARNING] Worker with pid 487092 was terminated due to signal 1
+[2023-09-05 07:41:09 +0000] [487085] [WARNING] Worker with pid 494483 was terminated due to signal 1
+[2023-09-05 07:41:09 +0000] [518642] [INFO] Booting worker with pid: 518642
+[2023-09-05 07:41:09 +0000] [518645] [INFO] Booting worker with pid: 518645
+[2023-09-05 07:41:09 +0000] [518643] [INFO] Booting worker with pid: 518643
+[2023-09-05 07:41:09 +0000] [518644] [INFO] Booting worker with pid: 518644
+[2023-09-05 07:41:09 +0000] [518641] [INFO] Booting worker with pid: 518641
+[2023-09-07 10:48:24 +0000] [487085] [CRITICAL] WORKER TIMEOUT (pid:518645)
+[2023-09-07 10:48:24 +0000] [518645] [INFO] Worker exiting (pid: 518645)
+[2023-09-07 10:48:25 +0000] [618301] [INFO] Booting worker with pid: 618301
+[2023-09-08 08:48:28 +0000] [518641] [INFO] Worker exiting (pid: 518641)
+[2023-09-08 08:48:28 +0000] [518642] [INFO] Worker exiting (pid: 518642)
+[2023-09-08 08:48:28 +0000] [518643] [INFO] Worker exiting (pid: 518643)
+[2023-09-08 08:48:28 +0000] [518644] [INFO] Worker exiting (pid: 518644)
+[2023-09-08 08:48:28 +0000] [618301] [INFO] Worker exiting (pid: 618301)
+[2023-09-08 08:48:28 +0000] [487085] [INFO] Handling signal: term
+[2023-09-08 08:48:29 +0000] [487085] [WARNING] Worker with pid 518644 was terminated due to signal 15
+[2023-09-08 08:48:29 +0000] [487085] [WARNING] Worker with pid 618301 was terminated due to signal 15
+[2023-09-08 08:48:29 +0000] [487085] [WARNING] Worker with pid 518642 was terminated due to signal 15
+[2023-09-08 08:48:29 +0000] [487085] [WARNING] Worker with pid 518641 was terminated due to signal 15
+[2023-09-08 08:48:29 +0000] [487085] [WARNING] Worker with pid 518643 was terminated due to signal 15
+[2023-09-08 08:48:29 +0000] [487085] [INFO] Shutting down: Master
+[2023-09-08 09:22:44 +0000] [3892] [INFO] Starting gunicorn 20.1.0
+[2023-09-08 09:22:44 +0000] [3892] [INFO] Listening at: http://0.0.0.0:8000 (3892)
+[2023-09-08 09:22:44 +0000] [3892] [INFO] Using worker: sync
+[2023-09-08 09:22:44 +0000] [3894] [INFO] Booting worker with pid: 3894
+[2023-09-08 09:22:44 +0000] [3895] [INFO] Booting worker with pid: 3895
+[2023-09-08 09:22:44 +0000] [3896] [INFO] Booting worker with pid: 3896
+[2023-09-08 09:22:44 +0000] [3897] [INFO] Booting worker with pid: 3897
+[2023-09-08 09:22:44 +0000] [3898] [INFO] Booting worker with pid: 3898
+[2023-09-08 09:23:24 +0000] [3892] [INFO] Handling signal: hup
+[2023-09-08 09:23:24 +0000] [3892] [INFO] Hang up: Master
+[2023-09-08 09:23:24 +0000] [3892] [WARNING] Worker with pid 3896 was terminated due to signal 1
+[2023-09-08 09:23:24 +0000] [3892] [WARNING] Worker with pid 3897 was terminated due to signal 1
+[2023-09-08 09:23:24 +0000] [4007] [INFO] Booting worker with pid: 4007
+[2023-09-08 09:23:24 +0000] [4009] [INFO] Booting worker with pid: 4009
+[2023-09-08 09:23:24 +0000] [4008] [INFO] Booting worker with pid: 4008
+[2023-09-08 09:23:24 +0000] [4011] [INFO] Booting worker with pid: 4011
+[2023-09-08 09:23:24 +0000] [4010] [INFO] Booting worker with pid: 4010
+[2023-09-10 03:20:40 +0000] [3892] [INFO] Handling signal: term
+[2023-09-10 03:20:40 +0000] [4007] [INFO] Worker exiting (pid: 4007)
+[2023-09-10 03:20:40 +0000] [4008] [INFO] Worker exiting (pid: 4008)
+[2023-09-10 03:20:40 +0000] [4009] [INFO] Worker exiting (pid: 4009)
+[2023-09-10 03:20:40 +0000] [4010] [INFO] Worker exiting (pid: 4010)
+[2023-09-10 03:20:40 +0000] [4011] [INFO] Worker exiting (pid: 4011)
+[2023-09-10 03:20:42 +0000] [3892] [INFO] Shutting down: Master
+[2023-09-10 03:21:09 +0000] [29728] [INFO] Starting gunicorn 20.1.0
+[2023-09-10 03:21:09 +0000] [29728] [INFO] Listening at: http://0.0.0.0:8000 (29728)
+[2023-09-10 03:21:09 +0000] [29728] [INFO] Using worker: sync
+[2023-09-10 03:21:09 +0000] [29729] [INFO] Booting worker with pid: 29729
+[2023-09-10 03:21:09 +0000] [29730] [INFO] Booting worker with pid: 29730
+[2023-09-10 03:21:09 +0000] [29731] [INFO] Booting worker with pid: 29731
+[2023-09-10 03:21:10 +0000] [29732] [INFO] Booting worker with pid: 29732
+[2023-09-10 03:21:10 +0000] [29733] [INFO] Booting worker with pid: 29733
+[2023-09-10 03:21:31 +0000] [29729] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_beta/main.py", line 58, in <module>
+    app.add_url_rule("/neuroai/requiregpt_report", view_func=avatar_talk2AI, methods=['GET', 'POST'])
+NameError: name 'avatar_talk2AI' is not defined
+[2023-09-10 03:21:31 +0000] [29729] [INFO] Worker exiting (pid: 29729)
+[2023-09-10 03:21:31 +0000] [29730] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_beta/main.py", line 58, in <module>
+    app.add_url_rule("/neuroai/requiregpt_report", view_func=avatar_talk2AI, methods=['GET', 'POST'])
+NameError: name 'avatar_talk2AI' is not defined
+[2023-09-10 03:21:31 +0000] [29730] [INFO] Worker exiting (pid: 29730)
+[2023-09-10 03:21:31 +0000] [29731] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_beta/main.py", line 58, in <module>
+    app.add_url_rule("/neuroai/requiregpt_report", view_func=avatar_talk2AI, methods=['GET', 'POST'])
+NameError: name 'avatar_talk2AI' is not defined
+[2023-09-10 03:21:31 +0000] [29731] [INFO] Worker exiting (pid: 29731)
+[2023-09-10 03:21:31 +0000] [29732] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_beta/main.py", line 58, in <module>
+    app.add_url_rule("/neuroai/requiregpt_report", view_func=avatar_talk2AI, methods=['GET', 'POST'])
+NameError: name 'avatar_talk2AI' is not defined
+[2023-09-10 03:21:31 +0000] [29732] [INFO] Worker exiting (pid: 29732)
+[2023-09-10 03:21:31 +0000] [29733] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_beta/main.py", line 58, in <module>
+    app.add_url_rule("/neuroai/requiregpt_report", view_func=avatar_talk2AI, methods=['GET', 'POST'])
+NameError: name 'avatar_talk2AI' is not defined
+[2023-09-10 03:21:31 +0000] [29733] [INFO] Worker exiting (pid: 29733)
+[2023-09-10 03:21:32 +0000] [29728] [WARNING] Worker with pid 29732 was terminated due to signal 15
+[2023-09-10 03:30:00 +0000] [31501] [INFO] Starting gunicorn 20.1.0
+[2023-09-10 03:30:00 +0000] [31501] [INFO] Listening at: http://0.0.0.0:8000 (31501)
+[2023-09-10 03:30:00 +0000] [31501] [INFO] Using worker: sync
+[2023-09-10 03:30:00 +0000] [31502] [INFO] Booting worker with pid: 31502
+[2023-09-10 03:30:00 +0000] [31503] [INFO] Booting worker with pid: 31503
+[2023-09-10 03:30:00 +0000] [31504] [INFO] Booting worker with pid: 31504
+[2023-09-10 03:30:00 +0000] [31505] [INFO] Booting worker with pid: 31505
+[2023-09-10 03:30:00 +0000] [31506] [INFO] Booting worker with pid: 31506
+[2023-09-10 03:32:22 +0000] [31501] [INFO] Handling signal: int
+[2023-09-10 03:32:22 +0000] [31503] [INFO] Worker exiting (pid: 31503)
+[2023-09-10 03:32:22 +0000] [31502] [INFO] Worker exiting (pid: 31502)
+[2023-09-10 03:32:22 +0000] [31505] [INFO] Worker exiting (pid: 31505)
+[2023-09-10 03:32:22 +0000] [31504] [INFO] Worker exiting (pid: 31504)
+[2023-09-10 03:32:22 +0000] [31506] [INFO] Worker exiting (pid: 31506)
+[2023-09-10 03:32:23 +0000] [31501] [INFO] Shutting down: Master
+[2023-09-10 03:34:37 +0000] [32136] [INFO] Starting gunicorn 20.1.0
+[2023-09-10 03:34:37 +0000] [32136] [INFO] Listening at: http://0.0.0.0:8000 (32136)
+[2023-09-10 03:34:37 +0000] [32136] [INFO] Using worker: sync
+[2023-09-10 03:34:37 +0000] [32137] [INFO] Booting worker with pid: 32137
+[2023-09-10 03:34:37 +0000] [32138] [INFO] Booting worker with pid: 32138
+[2023-09-10 03:34:37 +0000] [32139] [INFO] Booting worker with pid: 32139
+[2023-09-10 03:34:37 +0000] [32140] [INFO] Booting worker with pid: 32140
+[2023-09-10 03:34:37 +0000] [32141] [INFO] Booting worker with pid: 32141
+[2023-09-10 03:34:38 +0000] [32136] [INFO] Handling signal: winch
+[2023-09-10 03:36:35 +0000] [32136] [INFO] Handling signal: int
+[2023-09-10 03:36:35 +0000] [32137] [INFO] Worker exiting (pid: 32137)
+[2023-09-10 03:36:35 +0000] [32138] [INFO] Worker exiting (pid: 32138)
+[2023-09-10 03:36:35 +0000] [32140] [INFO] Worker exiting (pid: 32140)
+[2023-09-10 03:36:35 +0000] [32139] [INFO] Worker exiting (pid: 32139)
+[2023-09-10 03:36:35 +0000] [32141] [INFO] Worker exiting (pid: 32141)
+[2023-09-10 03:36:37 +0000] [32136] [INFO] Shutting down: Master
+[2023-09-10 03:38:27 +0000] [32957] [INFO] Starting gunicorn 20.1.0
+[2023-09-10 03:38:27 +0000] [32957] [INFO] Listening at: http://0.0.0.0:8000 (32957)
+[2023-09-10 03:38:27 +0000] [32957] [INFO] Using worker: sync
+[2023-09-10 03:38:27 +0000] [32958] [INFO] Booting worker with pid: 32958
+[2023-09-10 03:38:28 +0000] [32960] [INFO] Booting worker with pid: 32960
+[2023-09-10 03:38:28 +0000] [32959] [INFO] Booting worker with pid: 32959
+[2023-09-10 03:38:28 +0000] [32961] [INFO] Booting worker with pid: 32961
+[2023-09-10 03:38:28 +0000] [32962] [INFO] Booting worker with pid: 32962
+[2023-09-10 03:52:04 +0000] [32957] [INFO] Handling signal: winch
+[2023-09-10 03:52:04 +0000] [32957] [INFO] Handling signal: winch
+[2023-09-10 03:53:31 +0000] [32957] [INFO] Handling signal: winch
+[2023-09-10 03:54:07 +0000] [32957] [INFO] Handling signal: int
+[2023-09-10 03:54:07 +0000] [32958] [INFO] Worker exiting (pid: 32958)
+[2023-09-10 03:54:07 +0000] [32959] [INFO] Worker exiting (pid: 32959)
+[2023-09-10 03:54:07 +0000] [32961] [INFO] Worker exiting (pid: 32961)
+[2023-09-10 03:54:07 +0000] [32962] [INFO] Worker exiting (pid: 32962)
+[2023-09-10 03:54:07 +0000] [32960] [INFO] Worker exiting (pid: 32960)
+[2023-09-10 03:54:09 +0000] [32957] [INFO] Shutting down: Master
+[2023-09-10 03:54:15 +0000] [35473] [INFO] Starting gunicorn 20.1.0
+[2023-09-10 03:54:15 +0000] [35473] [INFO] Listening at: http://0.0.0.0:8000 (35473)
+[2023-09-10 03:54:15 +0000] [35473] [INFO] Using worker: sync
+[2023-09-10 03:54:15 +0000] [35476] [INFO] Booting worker with pid: 35476
+[2023-09-10 03:54:15 +0000] [35477] [INFO] Booting worker with pid: 35477
+[2023-09-10 03:54:15 +0000] [35478] [INFO] Booting worker with pid: 35478
+[2023-09-10 03:54:15 +0000] [35479] [INFO] Booting worker with pid: 35479
+[2023-09-10 03:54:15 +0000] [35480] [INFO] Booting worker with pid: 35480
+[2023-09-10 03:54:37 +0000] [35476] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_beta/main.py", line 158, in <module>
+    def home():
+  File "/usr/local/lib/python3.10/dist-packages/flask/scaffold.py", line 436, in decorator
+    self.add_url_rule(rule, endpoint, f, **options)
+  File "/usr/local/lib/python3.10/dist-packages/flask/scaffold.py", line 51, in wrapper_func
+    return f(self, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/flask/app.py", line 1059, in add_url_rule
+    raise AssertionError(
+AssertionError: View function mapping is overwriting an existing endpoint function: home
+[2023-09-10 03:54:37 +0000] [35476] [INFO] Worker exiting (pid: 35476)
+[2023-09-10 03:54:37 +0000] [35477] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_beta/main.py", line 158, in <module>
+    def home():
+  File "/usr/local/lib/python3.10/dist-packages/flask/scaffold.py", line 436, in decorator
+    self.add_url_rule(rule, endpoint, f, **options)
+  File "/usr/local/lib/python3.10/dist-packages/flask/scaffold.py", line 51, in wrapper_func
+    return f(self, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/flask/app.py", line 1059, in add_url_rule
+    raise AssertionError(
+AssertionError: View function mapping is overwriting an existing endpoint function: home
+[2023-09-10 03:54:37 +0000] [35477] [INFO] Worker exiting (pid: 35477)
+[2023-09-10 03:54:37 +0000] [35478] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_beta/main.py", line 158, in <module>
+    def home():
+  File "/usr/local/lib/python3.10/dist-packages/flask/scaffold.py", line 436, in decorator
+    self.add_url_rule(rule, endpoint, f, **options)
+  File "/usr/local/lib/python3.10/dist-packages/flask/scaffold.py", line 51, in wrapper_func
+    return f(self, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/flask/app.py", line 1059, in add_url_rule
+    raise AssertionError(
+AssertionError: View function mapping is overwriting an existing endpoint function: home
+[2023-09-10 03:54:37 +0000] [35478] [INFO] Worker exiting (pid: 35478)
+[2023-09-10 03:54:37 +0000] [35479] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_beta/main.py", line 158, in <module>
+    def home():
+  File "/usr/local/lib/python3.10/dist-packages/flask/scaffold.py", line 436, in decorator
+    self.add_url_rule(rule, endpoint, f, **options)
+  File "/usr/local/lib/python3.10/dist-packages/flask/scaffold.py", line 51, in wrapper_func
+    return f(self, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/flask/app.py", line 1059, in add_url_rule
+    raise AssertionError(
+AssertionError: View function mapping is overwriting an existing endpoint function: home
+[2023-09-10 03:54:37 +0000] [35479] [INFO] Worker exiting (pid: 35479)
+[2023-09-10 03:54:37 +0000] [35480] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_beta/main.py", line 158, in <module>
+    def home():
+  File "/usr/local/lib/python3.10/dist-packages/flask/scaffold.py", line 436, in decorator
+    self.add_url_rule(rule, endpoint, f, **options)
+  File "/usr/local/lib/python3.10/dist-packages/flask/scaffold.py", line 51, in wrapper_func
+    return f(self, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/flask/app.py", line 1059, in add_url_rule
+    raise AssertionError(
+AssertionError: View function mapping is overwriting an existing endpoint function: home
+[2023-09-10 03:54:37 +0000] [35480] [INFO] Worker exiting (pid: 35480)
+[2023-09-10 03:54:38 +0000] [35473] [WARNING] Worker with pid 35480 was terminated due to signal 15
+[2023-09-10 03:54:38 +0000] [35473] [WARNING] Worker with pid 35478 was terminated due to signal 15
+[2023-09-10 03:54:38 +0000] [35473] [WARNING] Worker with pid 35479 was terminated due to signal 15
+[2023-09-10 03:54:38 +0000] [35473] [WARNING] Worker with pid 35477 was terminated due to signal 15
+[2023-09-10 03:54:38 +0000] [35473] [INFO] Shutting down: Master
+[2023-09-10 03:54:38 +0000] [35473] [INFO] Reason: Worker failed to boot.
+[2023-09-10 03:55:28 +0000] [35687] [INFO] Starting gunicorn 20.1.0
+[2023-09-10 03:55:28 +0000] [35687] [INFO] Listening at: http://0.0.0.0:8000 (35687)
+[2023-09-10 03:55:28 +0000] [35687] [INFO] Using worker: sync
+[2023-09-10 03:55:28 +0000] [35688] [INFO] Booting worker with pid: 35688
+[2023-09-10 03:55:28 +0000] [35689] [INFO] Booting worker with pid: 35689
+[2023-09-10 03:55:28 +0000] [35690] [INFO] Booting worker with pid: 35690
+[2023-09-10 03:55:28 +0000] [35691] [INFO] Booting worker with pid: 35691
+[2023-09-10 03:55:28 +0000] [35692] [INFO] Booting worker with pid: 35692
+[2023-09-10 04:07:07 +0000] [35687] [CRITICAL] WORKER TIMEOUT (pid:35692)
+[2023-09-10 04:07:07 +0000] [35692] [INFO] Worker exiting (pid: 35692)
+[2023-09-10 04:07:08 +0000] [36820] [INFO] Booting worker with pid: 36820
+[2023-09-10 12:34:07 +0000] [35687] [CRITICAL] WORKER TIMEOUT (pid:35689)
+[2023-09-10 12:34:07 +0000] [35689] [INFO] Worker exiting (pid: 35689)
+[2023-09-10 12:34:07 +0000] [64169] [INFO] Booting worker with pid: 64169
+[2023-09-10 12:59:11 +0000] [35687] [INFO] Handling signal: term
+[2023-09-10 12:59:11 +0000] [35688] [INFO] Worker exiting (pid: 35688)
+[2023-09-10 12:59:11 +0000] [35690] [INFO] Worker exiting (pid: 35690)
+[2023-09-10 12:59:11 +0000] [36820] [INFO] Worker exiting (pid: 36820)
+[2023-09-10 12:59:11 +0000] [64169] [INFO] Worker exiting (pid: 64169)
+[2023-09-10 12:59:11 +0000] [35691] [INFO] Worker exiting (pid: 35691)
+[2023-09-10 12:59:13 +0000] [35687] [INFO] Shutting down: Master
+[2023-09-10 12:59:28 +0000] [67967] [INFO] Starting gunicorn 20.1.0
+[2023-09-10 12:59:28 +0000] [67967] [INFO] Listening at: http://0.0.0.0:8000 (67967)
+[2023-09-10 12:59:28 +0000] [67967] [INFO] Using worker: sync
+[2023-09-10 12:59:28 +0000] [67972] [INFO] Booting worker with pid: 67972
+[2023-09-10 12:59:28 +0000] [67973] [INFO] Booting worker with pid: 67973
+[2023-09-10 12:59:28 +0000] [67974] [INFO] Booting worker with pid: 67974
+[2023-09-10 12:59:28 +0000] [67975] [INFO] Booting worker with pid: 67975
+[2023-09-10 12:59:28 +0000] [67976] [INFO] Booting worker with pid: 67976
+[2023-09-10 12:59:49 +0000] [67972] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_beta/main.py", line 61, in <module>
+    app.add_url_rule("/grapes/grapes_talk2AI", view_func=grapes_talk2AI, methods=['GET', 'POST'])
+NameError: name 'grapes_talk2AI' is not defined
+[2023-09-10 12:59:49 +0000] [67972] [INFO] Worker exiting (pid: 67972)
+[2023-09-10 12:59:49 +0000] [67975] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_beta/main.py", line 61, in <module>
+    app.add_url_rule("/grapes/grapes_talk2AI", view_func=grapes_talk2AI, methods=['GET', 'POST'])
+NameError: name 'grapes_talk2AI' is not defined
+[2023-09-10 12:59:49 +0000] [67975] [INFO] Worker exiting (pid: 67975)
+[2023-09-10 12:59:49 +0000] [67973] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_beta/main.py", line 61, in <module>
+    app.add_url_rule("/grapes/grapes_talk2AI", view_func=grapes_talk2AI, methods=['GET', 'POST'])
+NameError: name 'grapes_talk2AI' is not defined
+[2023-09-10 12:59:49 +0000] [67976] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_beta/main.py", line 61, in <module>
+    app.add_url_rule("/grapes/grapes_talk2AI", view_func=grapes_talk2AI, methods=['GET', 'POST'])
+NameError: name 'grapes_talk2AI' is not defined
+[2023-09-10 12:59:49 +0000] [67973] [INFO] Worker exiting (pid: 67973)
+[2023-09-10 12:59:49 +0000] [67974] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_beta/main.py", line 61, in <module>
+    app.add_url_rule("/grapes/grapes_talk2AI", view_func=grapes_talk2AI, methods=['GET', 'POST'])
+NameError: name 'grapes_talk2AI' is not defined
+[2023-09-10 12:59:49 +0000] [67976] [INFO] Worker exiting (pid: 67976)
+[2023-09-10 12:59:49 +0000] [67974] [INFO] Worker exiting (pid: 67974)
+[2023-09-10 12:59:51 +0000] [67967] [WARNING] Worker with pid 67976 was terminated due to signal 15
+[2023-09-10 12:59:51 +0000] [67967] [WARNING] Worker with pid 67974 was terminated due to signal 15
+[2023-09-10 12:59:51 +0000] [67967] [WARNING] Worker with pid 67975 was terminated due to signal 15
+[2023-09-10 12:59:51 +0000] [67967] [WARNING] Worker with pid 67973 was terminated due to signal 15
+[2023-09-10 12:59:51 +0000] [67967] [INFO] Shutting down: Master
+[2023-09-10 12:59:51 +0000] [67967] [INFO] Reason: Worker failed to boot.
+[2023-09-10 13:00:49 +0000] [68239] [INFO] Starting gunicorn 20.1.0
+[2023-09-10 13:00:49 +0000] [68239] [INFO] Listening at: http://0.0.0.0:8000 (68239)
+[2023-09-10 13:00:49 +0000] [68239] [INFO] Using worker: sync
+[2023-09-10 13:00:49 +0000] [68241] [INFO] Booting worker with pid: 68241
+[2023-09-10 13:00:49 +0000] [68242] [INFO] Booting worker with pid: 68242
+[2023-09-10 13:00:49 +0000] [68243] [INFO] Booting worker with pid: 68243
+[2023-09-10 13:00:50 +0000] [68244] [INFO] Booting worker with pid: 68244
+[2023-09-10 13:00:50 +0000] [68246] [INFO] Booting worker with pid: 68246
+[2023-09-10 13:10:17 +0000] [68239] [INFO] Handling signal: term
+[2023-09-10 13:10:17 +0000] [68241] [INFO] Worker exiting (pid: 68241)
+[2023-09-10 13:10:17 +0000] [68242] [INFO] Worker exiting (pid: 68242)
+[2023-09-10 13:10:17 +0000] [68243] [INFO] Worker exiting (pid: 68243)
+[2023-09-10 13:10:17 +0000] [68244] [INFO] Worker exiting (pid: 68244)
+[2023-09-10 13:10:17 +0000] [68246] [INFO] Worker exiting (pid: 68246)
+[2023-09-10 13:10:19 +0000] [68239] [INFO] Shutting down: Master
+[2023-09-10 13:10:22 +0000] [69443] [INFO] Starting gunicorn 20.1.0
+[2023-09-10 13:10:22 +0000] [69443] [INFO] Listening at: http://0.0.0.0:8000 (69443)
+[2023-09-10 13:10:22 +0000] [69443] [INFO] Using worker: sync
+[2023-09-10 13:10:22 +0000] [69445] [INFO] Booting worker with pid: 69445
+[2023-09-10 13:10:22 +0000] [69446] [INFO] Booting worker with pid: 69446
+[2023-09-10 13:10:22 +0000] [69447] [INFO] Booting worker with pid: 69447
+[2023-09-10 13:10:22 +0000] [69448] [INFO] Booting worker with pid: 69448
+[2023-09-10 13:10:22 +0000] [69449] [INFO] Booting worker with pid: 69449
+[2023-09-10 13:10:43 +0000] [69445] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_beta/main.py", line 180, in <module>
+    def avatar():
+  File "/usr/local/lib/python3.10/dist-packages/flask/scaffold.py", line 436, in decorator
+    self.add_url_rule(rule, endpoint, f, **options)
+  File "/usr/local/lib/python3.10/dist-packages/flask/scaffold.py", line 51, in wrapper_func
+    return f(self, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/flask/app.py", line 1059, in add_url_rule
+    raise AssertionError(
+AssertionError: View function mapping is overwriting an existing endpoint function: avatar
+[2023-09-10 13:10:43 +0000] [69445] [INFO] Worker exiting (pid: 69445)
+[2023-09-10 13:10:44 +0000] [69447] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_beta/main.py", line 180, in <module>
+    def avatar():
+  File "/usr/local/lib/python3.10/dist-packages/flask/scaffold.py", line 436, in decorator
+    self.add_url_rule(rule, endpoint, f, **options)
+  File "/usr/local/lib/python3.10/dist-packages/flask/scaffold.py", line 51, in wrapper_func
+    return f(self, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/flask/app.py", line 1059, in add_url_rule
+    raise AssertionError(
+AssertionError: View function mapping is overwriting an existing endpoint function: avatar
+[2023-09-10 13:10:44 +0000] [69447] [INFO] Worker exiting (pid: 69447)
+[2023-09-10 13:10:44 +0000] [69446] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_beta/main.py", line 180, in <module>
+    def avatar():
+  File "/usr/local/lib/python3.10/dist-packages/flask/scaffold.py", line 436, in decorator
+    self.add_url_rule(rule, endpoint, f, **options)
+  File "/usr/local/lib/python3.10/dist-packages/flask/scaffold.py", line 51, in wrapper_func
+    return f(self, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/flask/app.py", line 1059, in add_url_rule
+    raise AssertionError(
+AssertionError: View function mapping is overwriting an existing endpoint function: avatar
+[2023-09-10 13:10:44 +0000] [69449] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_beta/main.py", line 180, in <module>
+    def avatar():
+  File "/usr/local/lib/python3.10/dist-packages/flask/scaffold.py", line 436, in decorator
+    self.add_url_rule(rule, endpoint, f, **options)
+  File "/usr/local/lib/python3.10/dist-packages/flask/scaffold.py", line 51, in wrapper_func
+    return f(self, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/flask/app.py", line 1059, in add_url_rule
+    raise AssertionError(
+AssertionError: View function mapping is overwriting an existing endpoint function: avatar
+[2023-09-10 13:10:44 +0000] [69448] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_beta/main.py", line 180, in <module>
+    def avatar():
+  File "/usr/local/lib/python3.10/dist-packages/flask/scaffold.py", line 436, in decorator
+    self.add_url_rule(rule, endpoint, f, **options)
+  File "/usr/local/lib/python3.10/dist-packages/flask/scaffold.py", line 51, in wrapper_func
+    return f(self, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/flask/app.py", line 1059, in add_url_rule
+    raise AssertionError(
+AssertionError: View function mapping is overwriting an existing endpoint function: avatar
+[2023-09-10 13:10:44 +0000] [69448] [INFO] Worker exiting (pid: 69448)
+[2023-09-10 13:10:44 +0000] [69449] [INFO] Worker exiting (pid: 69449)
+[2023-09-10 13:10:44 +0000] [69446] [INFO] Worker exiting (pid: 69446)
+[2023-09-10 13:10:45 +0000] [69443] [WARNING] Worker with pid 69447 was terminated due to signal 15
+[2023-09-10 13:10:45 +0000] [69443] [WARNING] Worker with pid 69449 was terminated due to signal 15
+[2023-09-10 13:10:45 +0000] [69443] [WARNING] Worker with pid 69448 was terminated due to signal 15
+[2023-09-10 13:10:45 +0000] [69443] [WARNING] Worker with pid 69446 was terminated due to signal 15
+[2023-09-10 13:10:45 +0000] [69443] [INFO] Shutting down: Master
+[2023-09-10 13:10:45 +0000] [69443] [INFO] Reason: Worker failed to boot.
+[2023-09-10 13:11:41 +0000] [69818] [INFO] Starting gunicorn 20.1.0
+[2023-09-10 13:11:41 +0000] [69818] [INFO] Listening at: http://0.0.0.0:8000 (69818)
+[2023-09-10 13:11:41 +0000] [69818] [INFO] Using worker: sync
+[2023-09-10 13:11:41 +0000] [69820] [INFO] Booting worker with pid: 69820
+[2023-09-10 13:11:41 +0000] [69821] [INFO] Booting worker with pid: 69821
+[2023-09-10 13:11:41 +0000] [69822] [INFO] Booting worker with pid: 69822
+[2023-09-10 13:11:41 +0000] [69823] [INFO] Booting worker with pid: 69823
+[2023-09-10 13:11:41 +0000] [69824] [INFO] Booting worker with pid: 69824
+[2023-09-10 13:23:40 +0000] [69818] [CRITICAL] WORKER TIMEOUT (pid:69821)
+[2023-09-10 13:23:40 +0000] [69821] [INFO] Worker exiting (pid: 69821)
+[2023-09-10 13:23:40 +0000] [70693] [INFO] Booting worker with pid: 70693
+[2023-09-10 13:23:58 +0000] [69818] [CRITICAL] WORKER TIMEOUT (pid:69823)
+[2023-09-10 13:23:58 +0000] [69823] [INFO] Worker exiting (pid: 69823)
+[2023-09-10 13:23:58 +0000] [70717] [INFO] Booting worker with pid: 70717
+[2023-09-10 13:24:16 +0000] [69818] [CRITICAL] WORKER TIMEOUT (pid:69822)
+[2023-09-10 13:24:16 +0000] [69822] [INFO] Worker exiting (pid: 69822)
+[2023-09-10 13:24:17 +0000] [70737] [INFO] Booting worker with pid: 70737
+[2023-09-10 15:56:14 +0000] [69818] [CRITICAL] WORKER TIMEOUT (pid:69820)
+[2023-09-10 15:56:14 +0000] [69820] [INFO] Worker exiting (pid: 69820)
+[2023-09-10 15:56:15 +0000] [72412] [INFO] Booting worker with pid: 72412
+[2023-09-11 05:41:27 +0000] [69818] [INFO] Handling signal: hup
+[2023-09-11 05:41:27 +0000] [69818] [INFO] Hang up: Master
+[2023-09-11 05:41:27 +0000] [74020] [INFO] Booting worker with pid: 74020
+[2023-09-11 05:41:27 +0000] [69818] [WARNING] Worker with pid 70693 was terminated due to signal 1
+[2023-09-11 05:41:27 +0000] [69818] [WARNING] Worker with pid 70717 was terminated due to signal 1
+[2023-09-11 05:41:27 +0000] [69818] [WARNING] Worker with pid 70737 was terminated due to signal 1
+[2023-09-11 05:41:27 +0000] [69818] [WARNING] Worker with pid 72412 was terminated due to signal 1
+[2023-09-11 05:41:27 +0000] [69818] [WARNING] Worker with pid 69824 was terminated due to signal 1
+[2023-09-11 05:41:27 +0000] [74021] [INFO] Booting worker with pid: 74021
+[2023-09-11 05:41:27 +0000] [74022] [INFO] Booting worker with pid: 74022
+[2023-09-11 05:41:27 +0000] [74023] [INFO] Booting worker with pid: 74023
+[2023-09-11 05:41:27 +0000] [74024] [INFO] Booting worker with pid: 74024
+[2023-09-12 10:49:20 +0000] [69818] [CRITICAL] WORKER TIMEOUT (pid:74023)
+[2023-09-12 10:49:20 +0000] [74023] [INFO] Worker exiting (pid: 74023)
+[2023-09-12 10:49:20 +0000] [95011] [INFO] Booting worker with pid: 95011
+[2023-09-16 22:36:23 +0000] [69818] [CRITICAL] WORKER TIMEOUT (pid:74024)
+[2023-09-16 22:36:23 +0000] [74024] [INFO] Worker exiting (pid: 74024)
+[2023-09-16 22:36:23 +0000] [181845] [INFO] Booting worker with pid: 181845
+[2023-09-16 23:08:18 +0000] [69818] [CRITICAL] WORKER TIMEOUT (pid:95011)
+[2023-09-16 23:08:18 +0000] [95011] [INFO] Worker exiting (pid: 95011)
+[2023-09-16 23:08:18 +0000] [181859] [INFO] Booting worker with pid: 181859
+[2023-09-18 09:05:51 +0000] [74020] [INFO] Worker exiting (pid: 74020)
+[2023-09-18 09:05:51 +0000] [74021] [INFO] Worker exiting (pid: 74021)
+[2023-09-18 09:05:51 +0000] [181859] [INFO] Worker exiting (pid: 181859)
+[2023-09-18 09:05:51 +0000] [74022] [INFO] Worker exiting (pid: 74022)
+[2023-09-18 09:05:51 +0000] [69818] [INFO] Handling signal: term
+[2023-09-18 09:05:51 +0000] [181845] [INFO] Worker exiting (pid: 181845)
+[2023-09-18 09:05:52 +0000] [69818] [WARNING] Worker with pid 74021 was terminated due to signal 15
+[2023-09-18 09:05:52 +0000] [69818] [WARNING] Worker with pid 74020 was terminated due to signal 15
+[2023-09-18 09:05:52 +0000] [69818] [WARNING] Worker with pid 181859 was terminated due to signal 15
+[2023-09-18 09:05:52 +0000] [69818] [WARNING] Worker with pid 74022 was terminated due to signal 15
+[2023-09-18 09:05:52 +0000] [69818] [WARNING] Worker with pid 181845 was terminated due to signal 15
+[2023-09-18 09:05:52 +0000] [69818] [INFO] Shutting down: Master
+[2023-09-21 13:05:22 +0000] [614078] [INFO] Starting gunicorn 20.1.0
+[2023-09-21 13:05:22 +0000] [614078] [INFO] Listening at: http://0.0.0.0:8000 (614078)
+[2023-09-21 13:05:22 +0000] [614078] [INFO] Using worker: sync
+[2023-09-21 13:05:22 +0000] [614080] [INFO] Booting worker with pid: 614080
+[2023-09-21 13:05:22 +0000] [614081] [INFO] Booting worker with pid: 614081
+[2023-09-21 13:05:22 +0000] [614082] [INFO] Booting worker with pid: 614082
+[2023-09-21 13:05:22 +0000] [614083] [INFO] Booting worker with pid: 614083
+[2023-09-21 13:05:22 +0000] [614084] [INFO] Booting worker with pid: 614084
+[2023-09-22 03:39:24 +0000] [614078] [INFO] Handling signal: hup
+[2023-09-22 03:39:24 +0000] [614078] [INFO] Hang up: Master
+[2023-09-22 03:39:24 +0000] [614078] [WARNING] Worker with pid 614080 was terminated due to signal 1
+[2023-09-22 03:39:24 +0000] [614078] [WARNING] Worker with pid 614081 was terminated due to signal 1
+[2023-09-22 03:39:24 +0000] [614078] [WARNING] Worker with pid 614083 was terminated due to signal 1
+[2023-09-22 03:39:24 +0000] [614078] [WARNING] Worker with pid 614084 was terminated due to signal 1
+[2023-09-22 03:39:24 +0000] [614078] [WARNING] Worker with pid 614082 was terminated due to signal 1
+[2023-09-22 03:39:24 +0000] [698161] [INFO] Booting worker with pid: 698161
+[2023-09-22 03:39:24 +0000] [698162] [INFO] Booting worker with pid: 698162
+[2023-09-22 03:39:24 +0000] [698163] [INFO] Booting worker with pid: 698163
+[2023-09-22 03:39:24 +0000] [698165] [INFO] Booting worker with pid: 698165
+[2023-09-22 03:39:24 +0000] [698164] [INFO] Booting worker with pid: 698164
+[2023-09-22 12:32:37 +0000] [614078] [CRITICAL] WORKER TIMEOUT (pid:698161)
+[2023-09-22 12:32:37 +0000] [698161] [INFO] Worker exiting (pid: 698161)
+[2023-09-22 12:32:37 +0000] [732014] [INFO] Booting worker with pid: 732014
+[2023-09-26 12:42:36 +0000] [614078] [INFO] Handling signal: term
+[2023-09-26 12:42:36 +0000] [732014] [INFO] Worker exiting (pid: 732014)
+[2023-09-26 12:42:36 +0000] [698164] [INFO] Worker exiting (pid: 698164)
+[2023-09-26 12:42:36 +0000] [698165] [INFO] Worker exiting (pid: 698165)
+[2023-09-26 12:42:36 +0000] [698163] [INFO] Worker exiting (pid: 698163)
+[2023-09-26 12:42:36 +0000] [698162] [INFO] Worker exiting (pid: 698162)
+[2023-09-26 12:42:38 +0000] [614078] [INFO] Shutting down: Master
+[2023-09-27 03:30:17 +0000] [7256] [INFO] Starting gunicorn 20.1.0
+[2023-09-27 03:30:17 +0000] [7256] [INFO] Listening at: http://0.0.0.0:8000 (7256)
+[2023-09-27 03:30:17 +0000] [7256] [INFO] Using worker: sync
+[2023-09-27 03:30:17 +0000] [7258] [INFO] Booting worker with pid: 7258
+[2023-09-27 03:30:18 +0000] [7259] [INFO] Booting worker with pid: 7259
+[2023-09-27 03:30:18 +0000] [7260] [INFO] Booting worker with pid: 7260
+[2023-09-27 03:30:18 +0000] [7262] [INFO] Booting worker with pid: 7262
+[2023-09-27 03:30:18 +0000] [7261] [INFO] Booting worker with pid: 7261
+[2023-09-27 03:51:26 +0000] [7256] [CRITICAL] WORKER TIMEOUT (pid:7259)
+[2023-09-27 03:51:26 +0000] [7259] [INFO] Worker exiting (pid: 7259)
+[2023-09-27 03:51:26 +0000] [10135] [INFO] Booting worker with pid: 10135
+[2023-09-30 03:56:34 +0000] [7256] [INFO] Handling signal: term
+[2023-09-30 03:56:34 +0000] [7260] [INFO] Worker exiting (pid: 7260)
+[2023-09-30 03:56:34 +0000] [7261] [INFO] Worker exiting (pid: 7261)
+[2023-09-30 03:56:34 +0000] [7262] [INFO] Worker exiting (pid: 7262)
+[2023-09-30 03:56:34 +0000] [10135] [INFO] Worker exiting (pid: 10135)
+[2023-09-30 03:56:34 +0000] [7258] [INFO] Worker exiting (pid: 7258)
+[2023-09-30 03:56:36 +0000] [7256] [INFO] Shutting down: Master
+[2023-09-30 03:56:44 +0000] [62624] [INFO] Starting gunicorn 20.1.0
+[2023-09-30 03:56:44 +0000] [62624] [INFO] Listening at: http://0.0.0.0:8000 (62624)
+[2023-09-30 03:56:44 +0000] [62624] [INFO] Using worker: sync
+[2023-09-30 03:56:44 +0000] [62629] [INFO] Booting worker with pid: 62629
+[2023-09-30 03:56:44 +0000] [62630] [INFO] Booting worker with pid: 62630
+[2023-09-30 03:56:44 +0000] [62631] [INFO] Booting worker with pid: 62631
+[2023-09-30 03:56:44 +0000] [62632] [INFO] Booting worker with pid: 62632
+[2023-09-30 03:56:44 +0000] [62633] [INFO] Booting worker with pid: 62633
+[2023-09-30 03:57:05 +0000] [62629] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_beta/main.py", line 192, in <module>
+    def avatar():
+  File "/usr/local/lib/python3.10/dist-packages/flask/scaffold.py", line 436, in decorator
+    self.add_url_rule(rule, endpoint, f, **options)
+  File "/usr/local/lib/python3.10/dist-packages/flask/scaffold.py", line 51, in wrapper_func
+    return f(self, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/flask/app.py", line 1059, in add_url_rule
+    raise AssertionError(
+AssertionError: View function mapping is overwriting an existing endpoint function: avatar
+[2023-09-30 03:57:05 +0000] [62629] [INFO] Worker exiting (pid: 62629)
+[2023-09-30 03:57:05 +0000] [62630] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_beta/main.py", line 192, in <module>
+    def avatar():
+  File "/usr/local/lib/python3.10/dist-packages/flask/scaffold.py", line 436, in decorator
+    self.add_url_rule(rule, endpoint, f, **options)
+  File "/usr/local/lib/python3.10/dist-packages/flask/scaffold.py", line 51, in wrapper_func
+    return f(self, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/flask/app.py", line 1059, in add_url_rule
+    raise AssertionError(
+AssertionError: View function mapping is overwriting an existing endpoint function: avatar
+[2023-09-30 03:57:05 +0000] [62633] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_beta/main.py", line 192, in <module>
+    def avatar():
+  File "/usr/local/lib/python3.10/dist-packages/flask/scaffold.py", line 436, in decorator
+    self.add_url_rule(rule, endpoint, f, **options)
+  File "/usr/local/lib/python3.10/dist-packages/flask/scaffold.py", line 51, in wrapper_func
+    return f(self, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/flask/app.py", line 1059, in add_url_rule
+    raise AssertionError(
+AssertionError: View function mapping is overwriting an existing endpoint function: avatar
+[2023-09-30 03:57:05 +0000] [62630] [INFO] Worker exiting (pid: 62630)
+[2023-09-30 03:57:05 +0000] [62633] [INFO] Worker exiting (pid: 62633)
+[2023-09-30 03:57:05 +0000] [62632] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_beta/main.py", line 192, in <module>
+    def avatar():
+  File "/usr/local/lib/python3.10/dist-packages/flask/scaffold.py", line 436, in decorator
+    self.add_url_rule(rule, endpoint, f, **options)
+  File "/usr/local/lib/python3.10/dist-packages/flask/scaffold.py", line 51, in wrapper_func
+    return f(self, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/flask/app.py", line 1059, in add_url_rule
+    raise AssertionError(
+AssertionError: View function mapping is overwriting an existing endpoint function: avatar
+[2023-09-30 03:57:05 +0000] [62632] [INFO] Worker exiting (pid: 62632)
+[2023-09-30 03:57:05 +0000] [62631] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/gunicorn/arbiter.py", line 589, in spawn_worker
+    worker.init_process()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 134, in init_process
+    self.load_wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/workers/base.py", line 146, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/base.py", line 67, in wsgi
+    self.callable = self.load()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 58, in load
+    return self.load_wsgiapp()
+  File "/usr/lib/python3/dist-packages/gunicorn/app/wsgiapp.py", line 48, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/usr/lib/python3/dist-packages/gunicorn/util.py", line 384, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/ubuntu/code-here/gptbased_aws_beta/main.py", line 192, in <module>
+    def avatar():
+  File "/usr/local/lib/python3.10/dist-packages/flask/scaffold.py", line 436, in decorator
+    self.add_url_rule(rule, endpoint, f, **options)
+  File "/usr/local/lib/python3.10/dist-packages/flask/scaffold.py", line 51, in wrapper_func
+    return f(self, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/flask/app.py", line 1059, in add_url_rule
+    raise AssertionError(
+AssertionError: View function mapping is overwriting an existing endpoint function: avatar
+[2023-09-30 03:57:05 +0000] [62631] [INFO] Worker exiting (pid: 62631)
+[2023-09-30 03:57:07 +0000] [62624] [WARNING] Worker with pid 62630 was terminated due to signal 15
+[2023-09-30 03:57:07 +0000] [62624] [WARNING] Worker with pid 62633 was terminated due to signal 15
+[2023-09-30 03:57:07 +0000] [62624] [WARNING] Worker with pid 62632 was terminated due to signal 15
+[2023-09-30 03:57:07 +0000] [62624] [WARNING] Worker with pid 62631 was terminated due to signal 15
+[2023-09-30 03:57:07 +0000] [62624] [INFO] Shutting down: Master
+[2023-09-30 03:57:07 +0000] [62624] [INFO] Reason: Worker failed to boot.
+[2023-09-30 03:58:33 +0000] [63403] [INFO] Starting gunicorn 20.1.0
+[2023-09-30 03:58:33 +0000] [63403] [INFO] Listening at: http://0.0.0.0:8000 (63403)
+[2023-09-30 03:58:33 +0000] [63403] [INFO] Using worker: sync
+[2023-09-30 03:58:33 +0000] [63415] [INFO] Booting worker with pid: 63415
+[2023-09-30 03:58:33 +0000] [63416] [INFO] Booting worker with pid: 63416
+[2023-09-30 03:58:33 +0000] [63417] [INFO] Booting worker with pid: 63417
+[2023-09-30 03:58:34 +0000] [63418] [INFO] Booting worker with pid: 63418
+[2023-09-30 03:58:34 +0000] [63419] [INFO] Booting worker with pid: 63419
+[2023-10-02 10:50:33 +0000] [63403] [CRITICAL] WORKER TIMEOUT (pid:63417)
+[2023-10-02 10:50:33 +0000] [63417] [INFO] Worker exiting (pid: 63417)
+[2023-10-02 10:50:33 +0000] [67900] [INFO] Booting worker with pid: 67900
+[2023-10-03 12:12:11 +0000] [63403] [INFO] Handling signal: term
+[2023-10-03 12:12:11 +0000] [67900] [INFO] Worker exiting (pid: 67900)
+[2023-10-03 12:12:11 +0000] [63419] [INFO] Worker exiting (pid: 63419)
+[2023-10-03 12:12:11 +0000] [63418] [INFO] Worker exiting (pid: 63418)
+[2023-10-03 12:12:11 +0000] [63416] [INFO] Worker exiting (pid: 63416)
+[2023-10-03 12:12:11 +0000] [63415] [INFO] Worker exiting (pid: 63415)
+[2023-10-03 12:12:13 +0000] [63403] [INFO] Shutting down: Master
+[2023-10-03 12:12:24 +0000] [74032] [INFO] Starting gunicorn 20.1.0
+[2023-10-03 12:12:24 +0000] [74032] [INFO] Listening at: http://0.0.0.0:8000 (74032)
+[2023-10-03 12:12:24 +0000] [74032] [INFO] Using worker: sync
+[2023-10-03 12:12:24 +0000] [74037] [INFO] Booting worker with pid: 74037
+[2023-10-03 12:12:24 +0000] [74038] [INFO] Booting worker with pid: 74038
+[2023-10-03 12:12:24 +0000] [74039] [INFO] Booting worker with pid: 74039
+[2023-10-03 12:12:24 +0000] [74040] [INFO] Booting worker with pid: 74040
+[2023-10-03 12:12:24 +0000] [74041] [INFO] Booting worker with pid: 74041
+[2023-10-03 12:20:26 +0000] [74032] [INFO] Handling signal: term
+[2023-10-03 12:20:26 +0000] [74037] [INFO] Worker exiting (pid: 74037)
+[2023-10-03 12:20:26 +0000] [74038] [INFO] Worker exiting (pid: 74038)
+[2023-10-03 12:20:26 +0000] [74039] [INFO] Worker exiting (pid: 74039)
+[2023-10-03 12:20:26 +0000] [74040] [INFO] Worker exiting (pid: 74040)
+[2023-10-03 12:20:26 +0000] [74041] [INFO] Worker exiting (pid: 74041)
+[2023-10-03 12:20:28 +0000] [74032] [INFO] Shutting down: Master
+[2023-10-03 12:20:34 +0000] [75461] [INFO] Starting gunicorn 20.1.0
+[2023-10-03 12:20:34 +0000] [75461] [INFO] Listening at: http://0.0.0.0:8000 (75461)
+[2023-10-03 12:20:34 +0000] [75461] [INFO] Using worker: sync
+[2023-10-03 12:20:34 +0000] [75466] [INFO] Booting worker with pid: 75466
+[2023-10-03 12:20:34 +0000] [75467] [INFO] Booting worker with pid: 75467
+[2023-10-03 12:20:34 +0000] [75468] [INFO] Booting worker with pid: 75468
+[2023-10-03 12:20:34 +0000] [75469] [INFO] Booting worker with pid: 75469
+[2023-10-03 12:20:34 +0000] [75470] [INFO] Booting worker with pid: 75470
+[2023-10-05 07:07:45 +0000] [75461] [CRITICAL] WORKER TIMEOUT (pid:75466)
+[2023-10-05 07:07:45 +0000] [75466] [INFO] Worker exiting (pid: 75466)
+[2023-10-05 07:07:45 +0000] [88585] [INFO] Booting worker with pid: 88585
+[2023-10-05 08:36:28 +0000] [75461] [CRITICAL] WORKER TIMEOUT (pid:88585)
+[2023-10-05 08:36:28 +0000] [88585] [INFO] Worker exiting (pid: 88585)
+[2023-10-05 08:36:28 +0000] [88628] [INFO] Booting worker with pid: 88628
+[2023-10-05 10:37:42 +0000] [75461] [INFO] Handling signal: hup
+[2023-10-05 10:37:42 +0000] [75461] [INFO] Hang up: Master
+[2023-10-05 10:37:42 +0000] [75461] [WARNING] Worker with pid 75468 was terminated due to signal 1
+[2023-10-05 10:37:42 +0000] [89974] [INFO] Booting worker with pid: 89974
+[2023-10-05 10:37:42 +0000] [89975] [INFO] Booting worker with pid: 89975
+[2023-10-05 10:37:42 +0000] [89976] [INFO] Booting worker with pid: 89976
+[2023-10-05 10:37:42 +0000] [75461] [WARNING] Worker with pid 75467 was terminated due to signal 1
+[2023-10-05 10:37:42 +0000] [75461] [WARNING] Worker with pid 75469 was terminated due to signal 1
+[2023-10-05 10:37:42 +0000] [75461] [WARNING] Worker with pid 75470 was terminated due to signal 1
+[2023-10-05 10:37:42 +0000] [75461] [WARNING] Worker with pid 88628 was terminated due to signal 1
+[2023-10-05 10:37:42 +0000] [89978] [INFO] Booting worker with pid: 89978
+[2023-10-05 10:37:42 +0000] [89977] [INFO] Booting worker with pid: 89977
+[2023-10-07 03:08:48 +0000] [89976] [INFO] Worker exiting (pid: 89976)
+[2023-10-07 03:08:48 +0000] [89978] [INFO] Worker exiting (pid: 89978)
+[2023-10-07 03:08:48 +0000] [75461] [INFO] Handling signal: term
+[2023-10-07 03:08:48 +0000] [89974] [INFO] Worker exiting (pid: 89974)
+[2023-10-07 03:08:48 +0000] [89975] [INFO] Worker exiting (pid: 89975)
+[2023-10-07 03:08:48 +0000] [89977] [INFO] Worker exiting (pid: 89977)
+[2023-10-07 03:08:48 +0000] [75461] [WARNING] Worker with pid 89977 was terminated due to signal 15
+[2023-10-07 03:08:48 +0000] [75461] [WARNING] Worker with pid 89976 was terminated due to signal 15
+[2023-10-07 03:08:48 +0000] [75461] [WARNING] Worker with pid 89975 was terminated due to signal 15
+[2023-10-07 03:08:48 +0000] [75461] [WARNING] Worker with pid 89978 was terminated due to signal 15
+[2023-10-07 03:08:48 +0000] [75461] [WARNING] Worker with pid 89974 was terminated due to signal 15
+[2023-10-07 03:08:48 +0000] [75461] [INFO] Shutting down: Master
+[2023-10-07 06:11:14 +0000] [168370] [INFO] Starting gunicorn 20.1.0
+[2023-10-07 06:11:14 +0000] [168370] [INFO] Listening at: http://0.0.0.0:8000 (168370)
+[2023-10-07 06:11:14 +0000] [168370] [INFO] Using worker: sync
+[2023-10-07 06:11:14 +0000] [168382] [INFO] Booting worker with pid: 168382
+[2023-10-07 06:11:15 +0000] [168386] [INFO] Booting worker with pid: 168386
+[2023-10-07 06:11:15 +0000] [168387] [INFO] Booting worker with pid: 168387
+[2023-10-07 06:11:15 +0000] [168388] [INFO] Booting worker with pid: 168388
+[2023-10-07 06:11:15 +0000] [168389] [INFO] Booting worker with pid: 168389
+[2023-10-07 10:51:04 +0000] [168370] [CRITICAL] WORKER TIMEOUT (pid:168389)
+[2023-10-07 10:51:04 +0000] [168389] [INFO] Worker exiting (pid: 168389)
+[2023-10-07 10:51:05 +0000] [188467] [INFO] Booting worker with pid: 188467
+[2023-10-08 06:51:00 +0000] [168370] [INFO] Handling signal: hup
+[2023-10-08 06:51:00 +0000] [168370] [INFO] Hang up: Master
+[2023-10-08 06:51:00 +0000] [210838] [INFO] Booting worker with pid: 210838
+[2023-10-08 06:51:00 +0000] [210839] [INFO] Booting worker with pid: 210839
+[2023-10-08 06:51:00 +0000] [210841] [INFO] Booting worker with pid: 210841
+[2023-10-08 06:51:00 +0000] [210840] [INFO] Booting worker with pid: 210840
+[2023-10-08 06:51:00 +0000] [168370] [WARNING] Worker with pid 168382 was terminated due to signal 1
+[2023-10-08 06:51:00 +0000] [168370] [WARNING] Worker with pid 168386 was terminated due to signal 1
+[2023-10-08 06:51:00 +0000] [168370] [WARNING] Worker with pid 168387 was terminated due to signal 1
+[2023-10-08 06:51:00 +0000] [168370] [WARNING] Worker with pid 168388 was terminated due to signal 1
+[2023-10-08 06:51:00 +0000] [168370] [WARNING] Worker with pid 188467 was terminated due to signal 1
+[2023-10-08 06:51:00 +0000] [210842] [INFO] Booting worker with pid: 210842
+[2023-10-09 06:57:23 +0000] [168370] [INFO] Handling signal: term
+[2023-10-09 06:57:23 +0000] [210839] [INFO] Worker exiting (pid: 210839)
+[2023-10-09 06:57:23 +0000] [210840] [INFO] Worker exiting (pid: 210840)
+[2023-10-09 06:57:23 +0000] [210838] [INFO] Worker exiting (pid: 210838)
+[2023-10-09 06:57:23 +0000] [210841] [INFO] Worker exiting (pid: 210841)
+[2023-10-09 06:57:23 +0000] [168370] [WARNING] Worker with pid 210841 was terminated due to signal 15
+[2023-10-09 06:57:23 +0000] [168370] [WARNING] Worker with pid 210839 was terminated due to signal 15
+[2023-10-09 06:57:23 +0000] [168370] [WARNING] Worker with pid 210838 was terminated due to signal 15
+[2023-10-09 06:57:23 +0000] [168370] [WARNING] Worker with pid 210840 was terminated due to signal 15
+[2023-10-09 06:57:23 +0000] [210842] [INFO] Worker exiting (pid: 210842)
+[2023-10-09 06:57:24 +0000] [168370] [INFO] Shutting down: Master
+[2023-10-11 05:22:51 +0000] [346521] [INFO] Starting gunicorn 20.1.0
+[2023-10-11 05:22:51 +0000] [346521] [INFO] Listening at: http://0.0.0.0:8000 (346521)
+[2023-10-11 05:22:51 +0000] [346521] [INFO] Using worker: sync
+[2023-10-11 05:22:51 +0000] [346523] [INFO] Booting worker with pid: 346523
+[2023-10-11 05:22:51 +0000] [346524] [INFO] Booting worker with pid: 346524
+[2023-10-11 05:22:51 +0000] [346525] [INFO] Booting worker with pid: 346525
+[2023-10-11 05:22:51 +0000] [346526] [INFO] Booting worker with pid: 346526
+[2023-10-11 05:22:51 +0000] [346527] [INFO] Booting worker with pid: 346527
+[2023-10-13 04:09:31 +0000] [346521] [CRITICAL] WORKER TIMEOUT (pid:346526)
+[2023-10-13 04:09:31 +0000] [346526] [INFO] Worker exiting (pid: 346526)
+[2023-10-13 04:09:31 +0000] [375097] [INFO] Booting worker with pid: 375097
+[2023-10-14 11:31:11 +0000] [346521] [CRITICAL] WORKER TIMEOUT (pid:346523)
+[2023-10-14 11:31:11 +0000] [346523] [INFO] Worker exiting (pid: 346523)
+[2023-10-14 11:31:12 +0000] [398830] [INFO] Booting worker with pid: 398830
+[2023-10-15 04:00:31 +0000] [346521] [CRITICAL] WORKER TIMEOUT (pid:346527)
+[2023-10-15 04:00:31 +0000] [346527] [INFO] Worker exiting (pid: 346527)
+[2023-10-15 04:00:31 +0000] [400507] [INFO] Booting worker with pid: 400507
+[2023-10-15 04:00:42 +0000] [346521] [CRITICAL] WORKER TIMEOUT (pid:346524)
+[2023-10-15 04:00:42 +0000] [346524] [INFO] Worker exiting (pid: 346524)
+[2023-10-15 04:00:43 +0000] [400509] [INFO] Booting worker with pid: 400509

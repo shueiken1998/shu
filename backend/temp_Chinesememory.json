@@ -1,0 +1,58 @@
+{
+    "1":{
+        "id": 1,
+        "time": "2024年6月8日",
+        "place": "东京都板桥区浮间公园",
+        "people": "我,网球教练,其他学员",
+        "event": "第一节网球课",
+        "mood": "快乐",
+        "details": "浮间公园的绣球花开了,很漂亮。网球场旁边,有一间很可爱的店铺。",
+        "impact and follow-up": "我中暑并且被晒伤了,下节课一定要注意",
+        "content": "2024年6月8日,我在东京都板桥区浮间公园参加了第一节网球课。我觉得网球的发球充满了力量感,很酷,所以对学习网球期待已久。而且网球教练和其他学员都是中国人,我渴望认识一些新的朋友。浮间公园的绣球花也在盛开,美丽极了。网球场旁边,有一间很可爱的店铺。然而,上课时的气温达到了30度以上,我中暑并且被晒伤了。下节课,我一定要注意保护自己,做好防晒。",
+        "image": [
+            {
+                "id": "1",
+                "name": "浮间公园的绣球花",
+                "url": "https://storage.googleapis.com/chatgpt_memory/demo-shu/memory/img/img_1_1726660975.png"
+            },
+            {
+                "id": "2",
+                "name": "晒伤",
+                "url": "https://storage.googleapis.com/chatgpt_memory/demo-shu/memory/img/img_2_1726660976.png"
+            },
+            {
+                "id": "3",
+                "name": "可爱的店铺",
+                "url": "https://storage.googleapis.com/chatgpt_memory/demo-shu/memory/img/img_3_1726660977.png"
+            }
+        ]
+    },
+    "2":{
+        "id": 2,
+        "time": "2024年5月30日",
+        "place": "神奈川县逗子市",
+        "people": "我,我的朋友lzy,lzy的发小:lzh,一对陌生的中国人情侣",
+        "event": "第67回逗子海岸花火大会",
+        "mood": "快乐",
+        "details": "有一对中国人情侣没有位置,于是我们同意他们坐在我们的野餐垫上一起看烟花",
+        "impact and follow-up": "lzh给我拍了一张与盛开的烟花的合影,我觉得这张照片算得上我的人生照片之一",
+        "content": "2024年5月30日,我和lzy、lzy的发小:lzh一起来到逗子,参加了第67回逗子海岸花火大会。当时,有一对中国情侣没有位置,他们请求加入我们。我其实不太乐意,我们坐着的位置本来就不大,而且陌生人加入会影响我们聊天。和lzy想了好一会,最后觉得都是中国人就帮他们一下吧,于是我们同意让他们坐在我们的野餐垫上,一起欣赏烟花。虽然我们是陌生人,但很幸运,大家共度了美好的时光,还留下了一张合影。lzh还给我拍了一张与盛开的烟花的合影,我觉得这张照片算得上我的人生照片之一。",
+        "image": [
+            {
+                "id": "4",
+                "name": "lzh给我拍的人生照片",
+                "url": "https://storage.googleapis.com/chatgpt_memory/demo-shu/memory/img/img_4_1726660978.png"
+            },
+            {
+                "id": "5",
+                "name": "逗子海岸花火大会",
+                "url": "https://storage.googleapis.com/chatgpt_memory/demo-shu/memory/img/img_5_1726660979.png"
+            },
+            {
+                "id": "6",
+                "name": "合影",
+                "url": "https://storage.googleapis.com/chatgpt_memory/demo-shu/memory/img/img_6_1726660980.png"
+            }
+        ]
+    }
+}
