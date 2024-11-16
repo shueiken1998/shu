@@ -31,7 +31,7 @@ from views_avatar import *
 app = Flask(__name__)
 
 # --------------------------------
-# 临时用测试文件
+app.add_url_rule("/avatar/avatar_requirevoice", view_func=avatar_requireVoice, methods=['GET', 'POST'])
 app.add_url_rule("/avatar/avatar_talk2AI", view_func=avatar_talk2AI, methods=['GET', 'POST'])
 app.add_url_rule("/avatar/avatar_clearchathistory", view_func=avatar_ClearHistory, methods=['GET', 'POST'])
 app.add_url_rule("/avatar/avatar_fetchchathistory", view_func=avatar_fetchHistory, methods=['GET', 'POST'])

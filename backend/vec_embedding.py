@@ -6,6 +6,7 @@ from vec_bert import *
 from vec_search import *
 from vec_translate import *
 from vec_gpt3 import *
+from useVecImg import *
 
 
 
@@ -39,7 +40,8 @@ for index in data:
             "mood": 0,
             "details": 0,
             "impact": 0,
-            "content": 0
+            "content": 0,
+            "image":[]
             
         }
         data_vecter[str(index)] = item_vecter
@@ -141,3 +143,37 @@ for index in data:
                 json.dump(data_vecter, f)
             print("saved...")
     except:print("error! - content")
+
+    # ----------------------------
+    # try:
+    try:
+        temp = item_vecter["image"] # list
+    except:
+        data_vecter[index]["image"] = []
+    try:
+        temp2 = item["image"] # list
+    except:
+        item["image"] = []
+
+
+
+    if(len(item_vecter["image"]) != len(item["image"])!= 0):
+
+
+        for img in item["image"]:
+            url = img["url"]
+            id = img["id"]
+
+            image_path = "/home/lighthouse/code_here/avatar_shu/backend/memory/img/" + str(id) + ".png"
+            vector = extract_vgg_features(image_path)
+            data_vecter[index]["image"].append({
+                "id":id,
+                "vector":vector
+            })
+            # print(vector)
+        # save
+        print("saving....")
+        with open(path_vector, 'w') as f:
+            json.dump(data_vecter, f)
+        print("saved...")
+    # except:print("error! - image")

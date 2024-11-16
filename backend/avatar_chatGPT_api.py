@@ -6,6 +6,7 @@ import time
 import datetime
 import json
 import openai
+from openai import OpenAI
 
 # minisql = MiniSQL("chatgpt_memory")
 from avatar_chatGPT_memory import *
@@ -16,42 +17,102 @@ from vec_search import *
 from collections import Counter
 
 
+os.environ["OPENAI_API_KEY"] = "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"
+# os.environ["OPENAI_API_KEY"] = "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"
+# openai.api_key = os.getenv("OPENAI_API_KEY")
+OpenAI.api_key = os.getenv("OPENAI_API_KEY")
+client = OpenAI()
+    
 
-# def compare_similarity_fromMemory(target,tag):
-#     try:
-#         if(type(isinstance(target, str)) and target != ""):
-#             # database
-#             path_vector = "/home/lighthouse/code_here/avatar_shu/backend/memory_vector.json"
-#             with open(path_vector, 'r') as f:
-#                 data_list = json.load(f)
 
-#             # target init ....
-#             target = translate_ja_to_en(target)
-#             print("-------target--------")
-#             print(target)
-#             vector_target =  bert_text_to_vector_2(target)
 
-#             results = []
-#             # Compute similarity for each pair of vectors
-#             for key in data_list.keys():
-#                 # print(key)
-#                 # print(data_list[key][tag])
-#                 # print(data_list[key])
 
-#                 if(data_list[key][tag] != 0):
-#                     sim = 1 - cosine(data_list[key][tag], vector_target)
-#                     results.append((key,sim))
+def useChatGpt_manual_reviewMem(data):
 
-#             # sort results 
-#             print(results)
-#             results = sorted(results, key=itemgetter(1), reverse=True)
-#             print(results[:3])
-#             return(results[:3])
-#         else:
-#             print([])
-#             return([])
-#     except:
-#         return([])
+    prompt = '''
+
+        ## 役割
+        あなたが記憶の相関度を分析するAIです。
+
+        ## 渡されるデータの構造
+        {
+            "candidate":{
+                "x":"ある記憶に関する描写",
+                "y":"ある記憶に関する描写",
+                ...
+            }
+            "keyword":{
+                'time': OOOOOOOOOO, 
+                'place': OOOOOOOOOO, 
+                'people': OOOOOOOOOO, 
+                'event': OOOOOOOOOO, 
+                'mood': OOOOOOOOOO, 
+                'details': OOOOOOOOOO, 
+                'impact': OOOOOOOOOO
+            }
+        }
+        ## 処理の流れ
+        上記keyword中のデータをよく見て、candidate中の各項目に対して、keywordに描写された内容と一致する番号を記録する
+
+        ## 戻り値のフォーマット
+        {
+            "pickup":[上記一致する項目番号のリスト]
+        }
+
+        ## 注意点
+        1 戻り値はJSON、それ以外は何も言わないでください。
+    '''
+
+    messageForGpt = []
+    messageForGpt.append({
+        "role":"system",
+        "content":prompt,
+    })
+    messageForGpt.append({
+        "role":"user",
+        "content":json.dumps(data),
+    })
+
+    # try:
+    response = client.chat.completions.create(model="gpt-4o",
+        # engine="gpt4-chat-test1",
+        messages=messageForGpt,
+    )
+
+    result = []
+    message_back = response.choices[0].message.content  #completion.choices[0].message.content
+    print("---------------useChatGpt_manual_reviewMem------------")
+    print(message_back)
+    
+    
+    try:
+        result = json.loads(message_back)["pickup"]
+        # print(result)
+        print("json")
+    except:
+        print("error - json")
+        pass
+
+    try:
+        result = json.loads(message_back.split("```")[1])["pickup"]
+        # print(result)
+        print("md")
+    except:
+        print("error - json")
+        pass
+        
+
+    try:
+        result = json.loads(message_back.split("```")[1].split("json")[1])["pickup"]
+        # print(result)
+        print("md+json")
+    except:
+        print("error - md+json")
+        pass
+    
+    return(result)
+    
+    
 
 
 def api_findMemByVector(args):
@@ -169,31 +230,25 @@ def api_findMemByVector(args):
         "keyword":args
     }
 
-    pickup = useChatGpt_manual_reviewMem2(data)
+    print("-------------pickup-----------")
+    pickup = useChatGpt_manual_reviewMem(data)
     print(pickup)
 
 
-    resultForGPT = "以下の記憶がありました："
-    for i in pickup:
-        resultForGPT += "\n" + str(i) + ". " + data_list[str(i)]["content"]
+    if(pickup == []):
+        resultForGPT = "一致する記憶がない"
+    else:
+        resultForGPT = "以下の記憶がありました："
+        for i in pickup:
+            resultForGPT += "\n" + str(i) + ". " + data_list[str(i)]["content"]
 
-        if (len(data_list[str(i)]["image"]) != 0):
-            resultForGPT += "\nまた、この記憶に関する画像は以下となる:\n"
-            for img in data_list[str(i)]["image"]:
-                resultForGPT += img["name"] + ":" + img["url"] + "\n"
+            if (len(data_list[str(i)]["image"]) != 0):
+                resultForGPT += "\nまた、この記憶に関する画像は以下となる:\n"
+                for img in data_list[str(i)]["image"]:
+                    resultForGPT += img["name"] + ":" + img["url"] + "\n"
 
 
-
-    # resultForGPT = "以下の記憶がありました：" 
-    # indexNum = 1
-    # for index in range(0,len(results)):
-    #     if(indexNum <= 3):
-    #         resultForGPT += "\n" + str(indexNum) + ". " + data_list[str(int(results[index]))]["content"]
-    #     indexNum += 1
-
-    # resultForGPT = "以下の記憶がありました：" + data_list[str(int(results[0]))]["content"]
-    # print("----------resultForGPT-----------")
-    # print(resultForGPT)
+    print("----------resultForGPT-----------")
     return(resultForGPT)
 
 
@@ -392,13 +447,13 @@ if __name__ == '__main__':
     # print(api_findImg(args))
 
     args = {}
-    args["time"] = "2024年4月7日"
-    args["place"] = "下落合駅"
-    args["people"] =  "私、友人のzat"
-    args["event"] = "友人の見送り"
-    args["mood"] =  "悲しい"
-    args["details"] = "見送りの前に、2024年4月6日、一緒に桜を見に行き、うちの近くの居酒屋で飲み、うちで一晩泊まりました。"
-    args["impact"] = 0
+    args["time"] = ""
+    args["place"] = ""
+    args["people"] =  ""
+    args["event"] = "第一节网球课"
+    args["mood"] =  ""
+    args["details"] = ""
+    args["impact"] = ""
     
 
     print(api_findMemByVector(args))

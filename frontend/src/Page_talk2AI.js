@@ -27,7 +27,8 @@ import {
 	CodepenOutlined,
 	CaretRightOutlined,
 	SettingOutlined,
-	NotificationOutlined
+	NotificationOutlined,
+	CloseCircleOutlined
 } from '@ant-design/icons';
 
 import logo_dplanner_small from "./static/neuroai_logo.png"
@@ -37,6 +38,15 @@ import gpticon from "./static/gpticon.png"
 import ReactMarkdown from 'react-markdown';
 
 
+
+
+const ImageRenderer = ({ src, alt }) => (
+  <img 
+    src={src} 
+    alt={alt}
+    style={{ width: '100%', maxWidth: 300}} // 你可以根据需要调整宽度
+  />
+);
 
 
 window.global = {
@@ -75,9 +85,10 @@ class Page_talk2AI extends Component {
         super(props);
         this.Ref_TextInput = React.createRef();
 		this.consoleEndRef = React.createRef();
+		this.audioRef = React.createRef();
 	}
 
-
+	
 
 	//pinState
 	state={
@@ -101,7 +112,8 @@ class Page_talk2AI extends Component {
 		resetFlag : false,
 		ifShowPromptTips : false,
 		ifClearingChatHistory : false,
-		mood:"neutral"
+		mood:"neutral",
+		audioUrl:0,
 		
 	}
 
@@ -289,9 +301,51 @@ class Page_talk2AI extends Component {
 		}	
 	} 
 
-	requireVoice=async()=>{
-		
+	requireVoice=async(text)=>{
+		this.setState({ifLoadingVoice:true})
+		try{
+			var url = env_serverAddress+"avatar/avatar_requirevoice"
+			let response= await fetch(url,{
+				method: 'post',
+				body: JSON.stringify({
+					text:text,
+				}), // 请求参数，JSON.stringify() JS 数据对象转换为 JSON 字符串
+				headers: {
+					'Content-Type': 'application/json'
+				}
+			})
+			let result = await response.json()
+			console.log(result)
+			// this.setState({audioUrl:result.url})
+			this.setState({ audioUrl: result.url }, this.playAudio);
+
+
+		}catch(error){
+			//...
+		}
+		this.setState({ifLoadingVoice:false})
 	}
+
+	playAudio = () => {
+		if (this.audioRef.current) {
+		  const playPromise = this.audioRef.current.play(); // 直接播放音频
+		  this.setState({ifPlaying:true})
+	
+		  if (playPromise !== undefined) {
+			playPromise.catch(error => {
+			  console.error('Audio playback failed:', error);
+			});
+		  }
+		}
+	  };
+
+	stopAudio = () => {
+		if (this.audioRef.current) {
+			this.audioRef.current.pause();
+			this.audioRef.current.currentTime = 0; // 重置播放时间
+		}
+		this.setState({ifPlaying:false})
+	};
 
 	
 
@@ -311,6 +365,8 @@ class Page_talk2AI extends Component {
 
 		var list_file_here = []
 		var list_file_gpt_here = []
+
+		const { audioUrl } = this.state;
 
 		for(var i in this.state.list_file){
 			var item = this.state.list_file[i]
@@ -456,11 +512,26 @@ class Page_talk2AI extends Component {
 																		</div> */}
 																	</div>
 																)}
-																<NotificationOutlined style={{fontSize:25,marginLeft:5,marginTop:3}}
-																onClick = {()=>{
-																	this.requireVoice()
-																}}
-																/>
+																{this.state.ifLoadingVoice ? (
+																	<LoadingOutlined style={{fontSize:25,marginLeft:5,marginTop:3}}/>
+																):(
+																	<div>
+																		{this.state.ifPlaying? (
+																			<CloseCircleOutlined style={{fontSize:15,marginLeft:10,marginTop:8}} onClick={this.stopAudio} />
+																		):(
+																			<NotificationOutlined style={{fontSize:25,marginLeft:5,marginTop:3}}
+																		onClick = {()=>{
+																			this.requireVoice(item.content)
+																		}}
+																		/>
+																		)}
+																		
+																		
+																		
+																	</div>
+																	
+																)}
+																
 															</div>
 	
 															
@@ -543,9 +614,11 @@ class Page_talk2AI extends Component {
 																				message.info("コピーしました🍀")
 																				copy(item.content)
 																			}}
-																			>
-																			<ReactMarkdown>
-																			{item.content}
+																			><ReactMarkdown 
+																				components={{
+																					img: ImageRenderer,
+																				}}
+																				style={{userSelect:"text"}}>{item.content}
 																			</ReactMarkdown>
 																		</div>
 																		{item.url != 0 && (
@@ -765,6 +838,16 @@ class Page_talk2AI extends Component {
 						
 
 				</div> */}
+				<div>
+					{audioUrl ? (
+					<audio ref={this.audioRef} src={audioUrl} autoPlay onEnded={()=>{
+						this.setState({ifPlaying:false})
+					}} />
+					) : (
+					""
+					)}
+				</div>
+			
 			</div>
 
 

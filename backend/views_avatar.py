@@ -6,11 +6,70 @@ import time
 import requests
 from flask_cors import CORS
 from avatar_chatGPT import *
+from avatar_chatGPT_api import *
 from simplelog import logger
 from datetime import datetime; 
 import socket
 from avatar_chatGPT_memory import *
 import json
+import hashlib
+from avatar_voice import *
+
+
+
+
+
+def avatar_requireVoice():
+
+    def file_exists_as_int(file_path):
+        # 使用 os.path.isfile() 检查文件是否存在
+        return 1 if os.path.isfile(file_path) else 0
+
+    def text_to_md5(text):
+        # 创建一个md5哈希对象
+        md5_hasher = hashlib.md5()
+        
+        # 更新哈希对象，注意需要编码成字节类型
+        md5_hasher.update(text.encode('utf-8'))
+        
+        # 获取十六进制的MD5字符串
+        md5_hex = md5_hasher.hexdigest()
+        
+        return md5_hex
+
+    try:
+
+        statusCode = 0
+        # try:
+            # フロントエンドから送信されたjsonを取得する
+        json_data = request.json
+        text = json_data["text"]
+        
+        id = text_to_md5(text)
+        file_path = "/home/lighthouse/code_here/avatar_shu/backend/temp/" + str(id) + ".mp3"
+
+
+        if(file_exists_as_int(file_path)):
+            temp_ = {
+                "url":"https://storage.googleapis.com/chatgpt_memory/demo-shu/memory/voice/" + str(id) + ".mp3",
+            } 
+        else:
+            temp_ = {
+                "url":useVoice(text),
+            } 
+    except:
+        temp_ = {
+            "url":0,
+        } 
+
+    # 返却するデータをjsonに変換する
+    temp = jsonify(temp_)
+    temp.headers.add("Access-Control-Allow-Origin", "*")  # 允许访问该资源的外域 URL。*允许来自任何域的请求
+
+    # jsonをフロントエンドに返す
+    return (temp)
+    
+
 
 
 
